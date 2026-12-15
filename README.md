@@ -3,6 +3,14 @@
 
 **Verify. Repair. Abstain.**
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Research](https://img.shields.io/badge/Research-Responsible%20AI-teal)
+![Agent Skill](https://img.shields.io/badge/Agent%20Skill-Claude-orange)
+![Tests](https://github.com/SekarBnY/Numeritas-Numerical-Factuality-for-Responsible-AI/actions/workflows/tests.yml/badge.svg)
+
+
+
 Numeritas is a research-oriented Python framework and Agent Skill
 for ambiguity-aware, evidence-constrained numerical verification
 and selective correction in LLM-generated scientific summaries.
@@ -12,8 +20,50 @@ source-supported repair candidates through contextual and
 cross-claim evidence, abstaining when insufficient evidence
 prevents a justified decision.
 
-Originally developed as the C2 research framework for
+Originally developed as the research framework for
 RAI Forum 2027.
+
+
+## Key Features
+
+- Evidence-constrained numerical verification.
+- Explicit entity, metric, and value repair candidates.
+- Contextual and cross-claim evidence fusion.
+- Ambiguity-aware selective correction.
+- Conservative abstention under insufficient evidence.
+- Physical source-cell provenance.
+- Deterministic and explainable decision-making.
+- Python API and command-line interface.
+- Claude Agent Skill integration.
+- Offline reproducibility without external API calls
+  when structured extraction is provided.
+
+
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Scientific Source Table] --> C[Semantic Grounding]
+    B[Generated Scientific Summary] --> E[Claim Extraction]
+    E --> C
+    C --> F[Numerical Verification]
+    F --> G{Supported Claim?}
+    G -->|Yes| H[Preserve]
+    G -->|No| I[Repair Candidate Enumeration]
+    I --> J[Contextual Evidence]
+    I --> K[Cross-Claim Evidence]
+    J --> L[Evidence Fusion]
+    K --> L
+    L --> M{Sufficient Evidence?}
+    M -->|Yes| N[Repair]
+    M -->|No| O[Abstain]
+    C -->|Unresolved| P[Unassessed]
+    H --> Q[Verification Report]
+    N --> Q
+    O --> Q
+    P --> Q
+```
 
 ## Research Status
 
@@ -24,6 +74,58 @@ Numeritas supports two implementation profiles:
 - `v3`: Independently evaluated research implementation.
 - `guarded-recovery`: Post-hoc robustness-enhanced implementation.
 
+
+## Research Results
+
+Numeritas was developed and evaluated using scientific
+tables derived from SciTaT, involving 160 unique papers
+across development and evaluation stages.
+
+| Metric | Independent V3 | Guarded Recovery |
+|---|---:|---:|
+| Decision Accuracy | 85.00% | 90.00% |
+| Clean Preservation | 95.00% | 100.00% |
+| Correction Accuracy | 90.00% | 90.00% |
+| Explicit Abstention Recall | 70.00% | 80.00% |
+| Safe Withholding | 100.00% | 100.00% |
+| Audited Natural Coverage | 59.05% | 85.71% |
+| Audited Corruption Restoration | 45.45% | 81.82% |
+
+The V3 results represent independent paper-disjoint
+evaluation. Guarded Recovery results represent post-hoc
+offline robustness improvements reproduced in Google Colab.
+
+Post-hoc results should not be interpreted as independent
+generalization performance.
+
+### Software Validation
+
+- 18 core engine unit tests.
+- 26 Agent Skill self-tests, including core tests.
+- 312/312 guarded-recovery prediction parity checks.
+- 218/218 archived V3 prediction parity checks.
+- Automated GitHub Actions testing.
+- Reproducible offline evaluation.
+
+
+## Limitations
+
+Numeritas is a research preview, not a general-purpose
+scientific fact-checker.
+
+- Focuses on direct scalar numerical claims.
+- Requires reliable scientific source tables.
+- Natural-language extraction and semantic grounding
+  may remain incomplete.
+- Comparative, superlative, and complex mathematical
+  reasoning are outside the evaluated scope.
+- Source-supported corrections may still differ from
+  the intended scientific claim.
+- Guarded Recovery has not undergone a new independent
+  evaluation.
+- Live Claude integration is under validation.
+
+Human review remains recommended for scientific publication.
 
 ## Install and try (no API keys)
 
