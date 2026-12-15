@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.env
+*.zip
+*.xlsx
+private-data/
+regression-report.json
+
+# Local Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local demonstration files
+/my_test.json
+/auto_test.json
+/result.json
+/result_python.json
+/result_auto.json
+
+# Credentials
+.env
+.env.*
+.claude/settings.local.json
+
+# Private research materials
+*.pdf
+*.ipynb
+*.zip
+*.xlsx
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+

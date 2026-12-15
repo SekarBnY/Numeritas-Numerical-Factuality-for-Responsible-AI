@@ -1,0 +1,32 @@
+Local Python runner tests (not live Claude integration)
+test_ambiguity (test_engine.EngineTests.test_ambiguity) ... ok
+test_conditions_not_merged (test_engine.EngineTests.test_conditions_not_merged) ... ok
+test_conflicting_evidence (test_engine.EngineTests.test_conflicting_evidence) ... ok
+test_context (test_engine.EngineTests.test_context) ... ok
+test_contrast_not_coreference (test_engine.EngineTests.test_contrast_not_coreference) ... ok
+test_counterfactual_anchor (test_engine.EngineTests.test_counterfactual_anchor) ... ok
+test_exact_target (test_engine.EngineTests.test_exact_target) ... ok
+test_gold_rejected (test_engine.EngineTests.test_gold_rejected) ... ok
+test_input_unchanged (test_engine.EngineTests.test_input_unchanged) ... ok
+test_mock_provider_extraction_isolation (test_engine.EngineTests.test_mock_provider_extraction_isolation) ... ok
+test_no_implicit_percent (test_engine.EngineTests.test_no_implicit_percent) ... ok
+test_no_provider_default (test_engine.EngineTests.test_no_provider_default) ... ok
+test_partial_token (test_engine.EngineTests.test_partial_token) ... ok
+test_physical_coordinates (test_engine.EngineTests.test_physical_coordinates) ... ok
+test_preserve (test_engine.EngineTests.test_preserve) ... ok
+test_rejected_claim_recorded (test_engine.EngineTests.test_rejected_claim_recorded) ... ok
+test_thresholds (test_engine.EngineTests.test_thresholds) ... ok
+test_unit_recovery (test_engine.EngineTests.test_unit_recovery) ... ok
+test_all_examples_both_profiles_full_output_parity (test_skill.SkillTests.test_all_examples_both_profiles_full_output_parity) ... ok
+test_grounding_payload (test_skill.SkillTests.test_grounding_payload) ... ok
+test_integrity (test_skill.SkillTests.test_integrity) ... ok
+test_no_gold_or_missing_extraction (test_skill.SkillTests.test_no_gold_or_missing_extraction) ... ok
+test_no_live_flag (test_skill.SkillTests.test_no_live_flag) ... ok
+test_output_file (test_skill.SkillTests.test_output_file) ... ok
+test_prompt_contains_only_summary_input (test_skill.SkillTests.test_prompt_contains_only_summary_input) ... ok
+test_rejected_proposal_preserved (test_skill.SkillTests.test_rejected_proposal_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 12.385s
+
+OK

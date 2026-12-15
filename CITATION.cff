@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Citation metadata draft: confirm authorship before release."
+title: "C2 Scientific Fidelity"
+version: 0.1.0
+type: software
+authors:
+  - name: "C2 Research Team (replace with confirmed author names)"

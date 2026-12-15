@@ -1,0 +1,37 @@
+{
+  "table": [
+    [
+      "Model",
+      "Accuracy (%)",
+      "F1 (%)"
+    ],
+    [
+      "BERT",
+      "92",
+      "91"
+    ],
+    [
+      "RoBERTa",
+      "95",
+      "94"
+    ]
+  ],
+  "summary": "BERT achieves 95% accuracy.",
+  "extraction": {
+    "claims": [
+      {
+        "id": "a",
+        "quote": "BERT achieves 95% accuracy",
+        "number_text": "95%",
+        "entity": "BERT",
+        "metric": "Accuracy",
+        "kind": "direct",
+        "condition": "",
+        "condition_quote": ""
+      }
+    ],
+    "links": [],
+    "focus": []
+  },
+  "grounding": {}
+}

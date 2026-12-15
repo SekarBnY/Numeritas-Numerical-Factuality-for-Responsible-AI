@@ -1,0 +1,17 @@
+{
+  "package": "c2fidelity",
+  "version": "0.1.0",
+  "files": {
+    "c2fidelity/__init__.py": "e1fd3bd09b31b954ec494dc641c1b0be22f252b5e845db875b2467d934674581",
+    "c2fidelity/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "c2fidelity/_frontend.py": "53e5097fed374c844a53bc7be9843b89af76ee7ee1eeba34ed326ca11018f459",
+    "c2fidelity/_legacy_normalization.py": "d0c886d9c1286bf2413b694e14fbfb49d53bdea6fecb79a185d33c6a28154ebd",
+    "c2fidelity/_reference.py": "5d35ebc3457ad2f9e19e7bf862fd360ca70abbabf27234e16a3ccc14e7ebe4a2",
+    "c2fidelity/cli.py": "359f96c2bd70ab4ea7779e45f2598945927f1e7c8ae7b780463c29df82280018",
+    "c2fidelity/decision.py": "89da30b55e9538e4b00f7b8ded9ec43c7acbd357a27e9023ffddae33668ff215",
+    "c2fidelity/pipeline.py": "45803e00b66ff277b8f2d7f36526dff5f7a0a6fd9802e8d650e30e92a3c1cab4",
+    "c2fidelity/prompts.py": "7404ef332110d54ae098c27f2b90df4a727faafa89e8c30dde0f3baba03acdfd",
+    "c2fidelity/providers.py": "41066d3d53c2ed79c769b27d72293d90a0db684c08833202db2fdff3f71d98b1",
+    "c2fidelity/recovery.py": "edf1d02ef96a270e7fd252a52b6775e790309cd372f511b58654c4b1a20d80eb"
+  }
+}
