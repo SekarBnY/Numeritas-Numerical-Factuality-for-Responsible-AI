@@ -1,0 +1,12 @@
+{
+  "condition_columns": [
+    "Split"
+  ],
+  "metric_columns": [
+    "Accuracy",
+    "F1"
+  ],
+  "numeric_markers": {
+    "†": "† = statistically significant"
+  }
+}

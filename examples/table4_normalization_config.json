@@ -1,0 +1,52 @@
+{
+  "condition_columns": [
+    "Input"
+  ],
+  "metric_columns": [
+    "Accuracy",
+    "Macro F1",
+    "Macro P",
+    "Macro R",
+    "∆F1 (H−F)"
+  ],
+  "metric_aliases": {
+    "macro precision": "Macro P",
+    "macro recall": "Macro R",
+    "headline-minus-full-text F1 difference": "∆F1 (H−F)"
+  },
+  "condition_aliases": {
+    "headline + body input": {
+      "Input": "Headline + body ⋆"
+    },
+    "headline-only input": {
+      "Input": "Headline only"
+    },
+    "512-token truncation": {
+      "Input": "Headline + body (512 tok)"
+    },
+    "native 1,024-token context": {
+      "Input": "Headline + body‡"
+    },
+    "headline-only": {
+      "Input": "Headline only"
+    },
+    "full text (headline + body)": {
+      "Input": "Headline + body"
+    },
+    "the headline alone": {
+      "Input": "Headline only"
+    },
+    "headline and body text": {
+      "Input": "Headline + body"
+    },
+    "headline text only": {
+      "Input": "Headline only"
+    },
+    "at 1,024 tokens": {
+      "Input": "Headline + body‡"
+    }
+  },
+  "numeric_markers": {
+    "†": "† = best value per metric"
+  }
+}
