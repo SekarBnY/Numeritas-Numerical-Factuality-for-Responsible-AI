@@ -1,0 +1,60 @@
+{
+  "profile": "guarded-recovery",
+  "decisions": [
+    {
+      "claim_id": "a",
+      "quote": "Orion in test reports 0.82 Accuracy",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 2,
+        "col": 2,
+        "original": "0.82†",
+        "normalized": "0.82",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = statistically significant"
+          }
+        ]
+      },
+      "engine_action": "preserve"
+    }
+  ],
+  "counts": {
+    "preserve": 1,
+    "repair": 0,
+    "abstain": 0,
+    "unassessed": 0
+  },
+  "verified_statements": [
+    {
+      "claim_id": "a",
+      "action": "preserve",
+      "original_quote": "Orion in test reports 0.82 Accuracy",
+      "verified_statement": "Orion | [Split=test] — Accuracy: 0.82.",
+      "row": 2,
+      "col": 2,
+      "raw_source": "0.82†",
+      "normalized_source": "0.82",
+      "source_provenance": {
+        "row": 2,
+        "col": 2,
+        "original": "0.82†",
+        "normalized": "0.82",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = statistically significant"
+          }
+        ]
+      }
+    }
+  ],
+  "withheld": [],
+  "verified_summary": "Orion | [Split=test] — Accuracy: 0.82.",
+  "note": "Experimental adapter-filtered report; not independent evaluation. Raw engine output separate. Only direct table-cell claims assessed."
+}

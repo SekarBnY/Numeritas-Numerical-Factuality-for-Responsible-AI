@@ -1,0 +1,473 @@
+{
+  "table": [
+    [
+      "Model",
+      "Input",
+      "Accuracy",
+      "Macro F1",
+      "Macro P",
+      "Macro R",
+      "∆F1 (H−F)"
+    ],
+    [
+      "TF-IDF + LogReg",
+      "Headline only",
+      "0.738",
+      "0.721",
+      "0.714",
+      "0.731",
+      "N/A"
+    ],
+    [
+      "TF-IDF + LogReg",
+      "Headline + body",
+      "0.822",
+      "0.812",
+      "0.803",
+      "0.824",
+      "−0.091"
+    ],
+    [
+      "mBERT",
+      "Headline only",
+      "0.792",
+      "0.771",
+      "0.771",
+      "0.772",
+      "N/A"
+    ],
+    [
+      "mBERT",
+      "Headline + body",
+      "0.845",
+      "0.833",
+      "0.835",
+      "0.831",
+      "−0.062"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline only",
+      "0.813",
+      "0.797",
+      "0.796",
+      "0.797",
+      "N/A"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline + body (512 tok)",
+      "0.856",
+      "0.843",
+      "0.839",
+      "0.849",
+      "−0.046"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline + body‡",
+      "0.861",
+      "0.847",
+      "0.850",
+      "0.845",
+      "−0.050"
+    ],
+    [
+      "CamemBERT-base",
+      "Headline only",
+      "0.812",
+      "0.794",
+      "0.801",
+      "0.790",
+      "N/A"
+    ],
+    [
+      "CamemBERT-base",
+      "Headline + body ⋆",
+      "0.860†",
+      "0.847†",
+      "0.843†",
+      "0.851†",
+      "−0.053"
+    ]
+  ],
+  "summary": "Table 4 reports test-set results (n = 13,146) for four model families, each evaluated with headline-only input and with headline + body input. The recommended CamemBERT-base model with headline + body input reaches an accuracy of 0.860, a macro F1 of 0.847, a macro precision of 0.843 and a macro recall of 0.851. With headline-only input, CamemBERT-base obtains an accuracy of 0.812 and a macro F1 of 0.794. CamemBERTav2-base with 512-token truncation obtains 0.856 accuracy and 0.843 macro F1, while at its native 1,024-token context it obtains 0.861 accuracy and 0.847 macro F1; its headline-only variant obtains a macro F1 of 0.797. With full text (headline + body), mBERT obtains a macro F1 of 0.833, but only 0.771 from the headline alone. For the TF-IDF + LogReg baseline, headline and body text yield a macro F1 of 0.812, whereas headline text only yields 0.721. Full text outperforms headline-only input for every family, with headline-minus-full-text F1 differences of −0.091 for TF-IDF + LogReg, −0.062 for mBERT, −0.050 for CamemBERTav2-base at 1,024 tokens, and −0.053 for CamemBERT-base. CamemBERT-base's macro F1 is 0.014 above mBERT's.",
+  "caption": "Table 4: Test set results (n = 13,146) across all models and input conditions. ⋆ = recommended deployment model; † = best value per metric (95% bootstrap CIs for ⋆: Accuracy [0.854, 0.866], Macro F1 [0.841, 0.854]); ‡ evaluated at native 1,024-token context (all other rows use 512-token truncation). ∆F1 (Headline only − Full text): negative values indicate full text outperforms headline-only.",
+  "context": "",
+  "extraction": {
+    "claims": [
+      {
+        "id": "c01",
+        "quote": "an accuracy of 0.860",
+        "number_text": "0.860",
+        "entity": "CamemBERT-base",
+        "metric": "accuracy",
+        "kind": "direct",
+        "condition": "headline + body input",
+        "condition_quote": "CamemBERT-base model with headline + body input"
+      },
+      {
+        "id": "c02",
+        "quote": "a macro F1 of 0.847",
+        "number_text": "0.847",
+        "entity": "CamemBERT-base",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "headline + body input",
+        "condition_quote": "CamemBERT-base model with headline + body input"
+      },
+      {
+        "id": "c03",
+        "quote": "a macro precision of 0.843",
+        "number_text": "0.843",
+        "entity": "CamemBERT-base",
+        "metric": "macro precision",
+        "kind": "direct",
+        "condition": "headline + body input",
+        "condition_quote": "CamemBERT-base model with headline + body input"
+      },
+      {
+        "id": "c04",
+        "quote": "a macro recall of 0.851",
+        "number_text": "0.851",
+        "entity": "CamemBERT-base",
+        "metric": "macro recall",
+        "kind": "direct",
+        "condition": "headline + body input",
+        "condition_quote": "CamemBERT-base model with headline + body input"
+      },
+      {
+        "id": "c05",
+        "quote": "an accuracy of 0.812",
+        "number_text": "0.812",
+        "entity": "CamemBERT-base",
+        "metric": "accuracy",
+        "kind": "direct",
+        "condition": "headline-only input",
+        "condition_quote": "With headline-only input, CamemBERT-base obtains"
+      },
+      {
+        "id": "c06",
+        "quote": "a macro F1 of 0.794",
+        "number_text": "0.794",
+        "entity": "CamemBERT-base",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "headline-only input",
+        "condition_quote": "With headline-only input, CamemBERT-base obtains"
+      },
+      {
+        "id": "c07",
+        "quote": "0.856 accuracy",
+        "number_text": "0.856",
+        "entity": "CamemBERTav2-base",
+        "metric": "accuracy",
+        "kind": "direct",
+        "condition": "512-token truncation",
+        "condition_quote": "CamemBERTav2-base with 512-token truncation obtains"
+      },
+      {
+        "id": "c08",
+        "quote": "0.843 macro F1",
+        "number_text": "0.843",
+        "entity": "CamemBERTav2-base",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "512-token truncation",
+        "condition_quote": "CamemBERTav2-base with 512-token truncation obtains"
+      },
+      {
+        "id": "c09",
+        "quote": "0.861 accuracy",
+        "number_text": "0.861",
+        "entity": "CamemBERTav2-base",
+        "metric": "accuracy",
+        "kind": "direct",
+        "condition": "native 1,024-token context",
+        "condition_quote": "at its native 1,024-token context it obtains"
+      },
+      {
+        "id": "c10",
+        "quote": "0.847 macro F1",
+        "number_text": "0.847",
+        "entity": "CamemBERTav2-base",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "native 1,024-token context",
+        "condition_quote": "at its native 1,024-token context it obtains"
+      },
+      {
+        "id": "c11",
+        "quote": "a macro F1 of 0.797",
+        "number_text": "0.797",
+        "entity": "CamemBERTav2-base",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "headline-only",
+        "condition_quote": "its headline-only variant obtains"
+      },
+      {
+        "id": "c12",
+        "quote": "a macro F1 of 0.833",
+        "number_text": "0.833",
+        "entity": "mBERT",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "full text (headline + body)",
+        "condition_quote": "With full text (headline + body)"
+      },
+      {
+        "id": "c13",
+        "quote": "only 0.771",
+        "number_text": "0.771",
+        "entity": "mBERT",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "the headline alone",
+        "condition_quote": "from the headline alone"
+      },
+      {
+        "id": "c14",
+        "quote": "a macro F1 of 0.812",
+        "number_text": "0.812",
+        "entity": "TF-IDF + LogReg",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "headline and body text",
+        "condition_quote": "headline and body text yield"
+      },
+      {
+        "id": "c15",
+        "quote": "yields 0.721",
+        "number_text": "0.721",
+        "entity": "TF-IDF + LogReg",
+        "metric": "macro F1",
+        "kind": "direct",
+        "condition": "headline text only",
+        "condition_quote": "whereas headline text only"
+      },
+      {
+        "id": "c16",
+        "quote": "−0.091 for TF-IDF + LogReg",
+        "number_text": "−0.091",
+        "entity": "TF-IDF + LogReg",
+        "metric": "headline-minus-full-text F1 difference",
+        "kind": "direct",
+        "condition": "",
+        "condition_quote": ""
+      },
+      {
+        "id": "c17",
+        "quote": "−0.062 for mBERT",
+        "number_text": "−0.062",
+        "entity": "mBERT",
+        "metric": "headline-minus-full-text F1 difference",
+        "kind": "direct",
+        "condition": "",
+        "condition_quote": ""
+      },
+      {
+        "id": "c18",
+        "quote": "−0.050 for CamemBERTav2-base",
+        "number_text": "−0.050",
+        "entity": "CamemBERTav2-base",
+        "metric": "headline-minus-full-text F1 difference",
+        "kind": "direct",
+        "condition": "at 1,024 tokens",
+        "condition_quote": "at 1,024 tokens"
+      },
+      {
+        "id": "c19",
+        "quote": "−0.053 for CamemBERT-base",
+        "number_text": "−0.053",
+        "entity": "CamemBERT-base",
+        "metric": "headline-minus-full-text F1 difference",
+        "kind": "direct",
+        "condition": "",
+        "condition_quote": ""
+      },
+      {
+        "id": "c20",
+        "quote": "n = 13,146",
+        "number_text": "13,146",
+        "entity": "test set",
+        "metric": "n",
+        "kind": "direct",
+        "condition": "",
+        "condition_quote": ""
+      },
+      {
+        "id": "c21",
+        "quote": "macro F1 is 0.014 above",
+        "number_text": "0.014",
+        "entity": "CamemBERT-base",
+        "metric": "macro F1 difference versus mBERT",
+        "kind": "other",
+        "condition": "",
+        "condition_quote": ""
+      }
+    ],
+    "links": [
+      {
+        "a": "c01",
+        "b": "c02",
+        "field": "entity",
+        "quote": "an accuracy of 0.860, a macro F1 of 0.847"
+      },
+      {
+        "a": "c02",
+        "b": "c03",
+        "field": "entity",
+        "quote": "a macro F1 of 0.847, a macro precision of 0.843"
+      },
+      {
+        "a": "c03",
+        "b": "c04",
+        "field": "entity",
+        "quote": "a macro precision of 0.843 and a macro recall of 0.851"
+      },
+      {
+        "a": "c05",
+        "b": "c06",
+        "field": "entity",
+        "quote": "an accuracy of 0.812 and a macro F1 of 0.794"
+      },
+      {
+        "a": "c07",
+        "b": "c08",
+        "field": "entity",
+        "quote": "0.856 accuracy and 0.843 macro F1"
+      },
+      {
+        "a": "c09",
+        "b": "c10",
+        "field": "entity",
+        "quote": "0.861 accuracy and 0.847 macro F1"
+      },
+      {
+        "a": "c16",
+        "b": "c17",
+        "field": "metric",
+        "quote": "−0.091 for TF-IDF + LogReg, −0.062 for mBERT"
+      }
+    ],
+    "focus": []
+  },
+  "grounding": {
+    "mappings": [
+      {
+        "id": "c01",
+        "row": 9,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "CamemBERT-base + 'headline + body input' -> row 'CamemBERT-base | Headline + body ⋆'; accuracy -> 'Accuracy'"
+      },
+      {
+        "id": "c02",
+        "row": 9,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "same row; macro F1 -> 'Macro F1'"
+      },
+      {
+        "id": "c03",
+        "row": 9,
+        "col": 4,
+        "entity_axis": "row",
+        "reason": "same row; macro precision -> 'Macro P'"
+      },
+      {
+        "id": "c04",
+        "row": 9,
+        "col": 5,
+        "entity_axis": "row",
+        "reason": "same row; macro recall -> 'Macro R'"
+      },
+      {
+        "id": "c05",
+        "row": 8,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "CamemBERT-base + 'headline-only input' -> 'CamemBERT-base | Headline only'; accuracy"
+      },
+      {
+        "id": "c06",
+        "row": 8,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "same row; macro F1"
+      },
+      {
+        "id": "c07",
+        "row": 6,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "CamemBERTav2-base + '512-token truncation' -> row labelled '(512 tok)'; accuracy"
+      },
+      {
+        "id": "c08",
+        "row": 6,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "same row; macro F1"
+      },
+      {
+        "id": "c09",
+        "row": 7,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "CamemBERTav2-base + 'native 1,024-token context' -> row marked ‡ (caption: ‡ = native 1,024-token context); accuracy"
+      },
+      {
+        "id": "c10",
+        "row": 7,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "same row; macro F1"
+      },
+      {
+        "id": "c11",
+        "row": 5,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "CamemBERTav2-base + 'headline-only' -> 'CamemBERTav2-base | Headline only'; macro F1"
+      },
+      {
+        "id": "c12",
+        "row": 4,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "mBERT + 'full text (headline + body)' -> 'mBERT | Headline + body'; macro F1"
+      },
+      {
+        "id": "c13",
+        "row": 3,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "mBERT + 'the headline alone' -> 'mBERT | Headline only'; macro F1"
+      },
+      {
+        "id": "c14",
+        "row": 2,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "TF-IDF + LogReg + 'headline and body text' -> 'TF-IDF + LogReg | Headline + body'; macro F1"
+      },
+      {
+        "id": "c15",
+        "row": 1,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "TF-IDF + LogReg + 'headline text only' -> 'TF-IDF + LogReg | Headline only'; macro F1"
+      },
+      {
+        "id": "c18",
+        "row": 7,
+        "col": 6,
+        "entity_axis": "row",
+        "reason": "CamemBERTav2-base + 'at 1,024 tokens' -> ‡ row (caption); '∆F1 (H−F)' = headline-minus-full-text F1 difference"
+      }
+    ],
+    "focus_mappings": []
+  }
+}

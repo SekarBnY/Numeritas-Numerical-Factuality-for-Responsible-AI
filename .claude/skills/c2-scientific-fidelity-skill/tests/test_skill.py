@@ -18,7 +18,7 @@ def cmd(*args):
     return subprocess.run([sys.executable,str(SCRIPT),*map(str,args)],capture_output=True,text=True,encoding='utf-8',cwd=tempfile.gettempdir())
 
 class SkillTests(unittest.TestCase):
-    def test_integrity(self): self.assertEqual(s.check_integrity(),11)
+    def test_integrity(self): self.assertEqual(s.check_integrity(),12)
     def test_all_examples_both_profiles_full_output_parity(self):
         for profile in ('v3','guarded-recovery'):
             for name,action in [('clean','preserve'),('ambiguous','abstain'),('context_resolved','repair')]:

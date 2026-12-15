@@ -1,0 +1,767 @@
+{
+  "profile": "guarded-recovery",
+  "decisions": [
+    {
+      "claim_id": "c01",
+      "quote": "an accuracy of 0.860",
+      "kind": "direct",
+      "aligned_tuple": [
+        9,
+        2,
+        "0.86",
+        ""
+      ],
+      "grounding": {
+        "id": "c01",
+        "row": 9,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        9,
+        2,
+        "0.86",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c02",
+      "quote": "a macro F1 of 0.847",
+      "kind": "direct",
+      "aligned_tuple": [
+        9,
+        3,
+        "0.847",
+        ""
+      ],
+      "grounding": {
+        "id": "c02",
+        "row": 9,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        9,
+        3,
+        "0.847",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c03",
+      "quote": "a macro precision of 0.843",
+      "kind": "direct",
+      "aligned_tuple": [
+        9,
+        4,
+        "0.843",
+        ""
+      ],
+      "grounding": {
+        "id": "c03",
+        "row": 9,
+        "col": 4,
+        "entity_axis": "row",
+        "reason": "metric 'macro precision' -> col 4: header 'Macro P' (P = precision, abbreviation); entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        9,
+        4,
+        "0.843",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c04",
+      "quote": "a macro recall of 0.851",
+      "kind": "direct",
+      "aligned_tuple": [
+        9,
+        5,
+        "0.851",
+        ""
+      ],
+      "grounding": {
+        "id": "c04",
+        "row": 9,
+        "col": 5,
+        "entity_axis": "row",
+        "reason": "metric 'macro recall' -> col 5: header 'Macro R' (R = recall, abbreviation); entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        9,
+        5,
+        "0.851",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c05",
+      "quote": "an accuracy of 0.812",
+      "kind": "direct",
+      "aligned_tuple": [
+        8,
+        2,
+        "0.812",
+        ""
+      ],
+      "grounding": {
+        "id": "c05",
+        "row": 8,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline-only input' (inp='Headline only') -> candidate rows [8]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        8,
+        2,
+        "0.812",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c06",
+      "quote": "a macro F1 of 0.794",
+      "kind": "direct",
+      "aligned_tuple": [
+        8,
+        3,
+        "0.794",
+        ""
+      ],
+      "grounding": {
+        "id": "c06",
+        "row": 8,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline-only input' (inp='Headline only') -> candidate rows [8]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        8,
+        3,
+        "0.794",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c07",
+      "quote": "0.856 accuracy",
+      "kind": "direct",
+      "aligned_tuple": [
+        6,
+        2,
+        "0.856",
+        ""
+      ],
+      "grounding": {
+        "id": "c07",
+        "row": 6,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        6,
+        2,
+        "0.856",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c08",
+      "quote": "0.843 macro F1",
+      "kind": "direct",
+      "aligned_tuple": [
+        6,
+        3,
+        "0.843",
+        ""
+      ],
+      "grounding": {
+        "id": "c08",
+        "row": 6,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        6,
+        3,
+        "0.843",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c09",
+      "quote": "0.861 accuracy",
+      "kind": "direct",
+      "aligned_tuple": [
+        7,
+        2,
+        "0.861",
+        ""
+      ],
+      "grounding": {
+        "id": "c09",
+        "row": 7,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        7,
+        2,
+        "0.861",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c10",
+      "quote": "0.847 macro F1",
+      "kind": "direct",
+      "aligned_tuple": [
+        7,
+        3,
+        "0.847",
+        ""
+      ],
+      "grounding": {
+        "id": "c10",
+        "row": 7,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        7,
+        3,
+        "0.847",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c11",
+      "quote": "a macro F1 of 0.797",
+      "kind": "direct",
+      "aligned_tuple": [
+        5,
+        3,
+        "0.797",
+        ""
+      ],
+      "grounding": {
+        "id": "c11",
+        "row": 5,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'headline-only' (inp='Headline only') -> candidate rows [5]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        5,
+        3,
+        "0.797",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c12",
+      "quote": "a macro F1 of 0.833",
+      "kind": "direct",
+      "aligned_tuple": [
+        4,
+        3,
+        "0.833",
+        ""
+      ],
+      "grounding": {
+        "id": "c12",
+        "row": 4,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'mBERT' -> candidate rows [3, 4]; condition 'full text (headline + body)' (inp='Headline + body') -> candidate rows [4]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        4,
+        3,
+        "0.833",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c13",
+      "quote": "only 0.771",
+      "kind": "direct",
+      "aligned_tuple": [
+        3,
+        3,
+        "0.771",
+        ""
+      ],
+      "grounding": {
+        "id": "c13",
+        "row": 3,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'mBERT' -> candidate rows [3, 4]; condition 'the headline alone' (inp='Headline only') -> candidate rows [3]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        3,
+        3,
+        "0.771",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c14",
+      "quote": "a macro F1 of 0.812",
+      "kind": "direct",
+      "aligned_tuple": [
+        2,
+        3,
+        "0.812",
+        ""
+      ],
+      "grounding": {
+        "id": "c14",
+        "row": 2,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; condition 'headline and body text' (inp='Headline + body') -> candidate rows [2]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        2,
+        3,
+        "0.812",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c15",
+      "quote": "yields 0.721",
+      "kind": "direct",
+      "aligned_tuple": [
+        1,
+        3,
+        "0.721",
+        ""
+      ],
+      "grounding": {
+        "id": "c15",
+        "row": 1,
+        "col": 3,
+        "entity_axis": "row",
+        "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; condition 'headline text only' (inp='Headline only') -> candidate rows [1]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        1,
+        3,
+        "0.721",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c16",
+      "quote": "−0.091 for TF-IDF + LogReg",
+      "kind": "direct",
+      "aligned_tuple": [
+        2,
+        6,
+        "-0.091",
+        ""
+      ],
+      "grounding": {
+        "id": "c16",
+        "row": 2,
+        "col": 6,
+        "entity_axis": "row",
+        "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [2] (value of the cell is NOT compared with the claim)"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        2,
+        6,
+        "-0.091",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c17",
+      "quote": "−0.062 for mBERT",
+      "kind": "direct",
+      "aligned_tuple": [
+        4,
+        6,
+        "-0.062",
+        ""
+      ],
+      "grounding": {
+        "id": "c17",
+        "row": 4,
+        "col": 6,
+        "entity_axis": "row",
+        "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'mBERT' -> candidate rows [3, 4]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [4] (value of the cell is NOT compared with the claim)"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        4,
+        6,
+        "-0.062",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c18",
+      "quote": "−0.050 for CamemBERTav2-base",
+      "kind": "direct",
+      "aligned_tuple": [
+        7,
+        6,
+        "-0.05",
+        ""
+      ],
+      "grounding": {
+        "id": "c18",
+        "row": 7,
+        "col": 6,
+        "entity_axis": "row",
+        "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'at 1,024 tokens' (ctx='native 1,024-token context') -> candidate rows [7]"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        7,
+        6,
+        "-0.05",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c19",
+      "quote": "−0.053 for CamemBERT-base",
+      "kind": "direct",
+      "aligned_tuple": [
+        9,
+        6,
+        "-0.053",
+        ""
+      ],
+      "grounding": {
+        "id": "c19",
+        "row": 9,
+        "col": 6,
+        "entity_axis": "row",
+        "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'CamemBERT-base' -> candidate rows [8, 9]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [9] (value of the cell is NOT compared with the claim)"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        9,
+        6,
+        "-0.053",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    },
+    {
+      "claim_id": "c20",
+      "quote": "n = 13,146",
+      "kind": "direct",
+      "aligned_tuple": null,
+      "grounding": null,
+      "alignment_status": "unresolved semantic grounding",
+      "action": "unassessed",
+      "cell": null,
+      "detected_error": null,
+      "reason": "unresolved target grounding",
+      "treatment": "withhold on disagreement or insufficient independently grounded evidence"
+    },
+    {
+      "claim_id": "c21",
+      "quote": "macro F1 is 0.014 above",
+      "kind": "other",
+      "action": "unassessed",
+      "cell": null,
+      "reason": "non-direct scope",
+      "treatment": "withhold on disagreement or insufficient independently grounded evidence"
+    }
+  ],
+  "trace": [],
+  "verified_statements": [
+    {
+      "claim_id": "c01",
+      "action": "preserve",
+      "original_quote": "an accuracy of 0.860",
+      "verified_statement": "CamemBERT-base | Headline + body — Accuracy: 0.86.",
+      "row": 9,
+      "col": 2,
+      "raw_source": "0.860"
+    },
+    {
+      "claim_id": "c02",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.847",
+      "verified_statement": "CamemBERT-base | Headline + body — Macro F1: 0.847.",
+      "row": 9,
+      "col": 3,
+      "raw_source": "0.847"
+    },
+    {
+      "claim_id": "c03",
+      "action": "preserve",
+      "original_quote": "a macro precision of 0.843",
+      "verified_statement": "CamemBERT-base | Headline + body — Macro P: 0.843.",
+      "row": 9,
+      "col": 4,
+      "raw_source": "0.843"
+    },
+    {
+      "claim_id": "c04",
+      "action": "preserve",
+      "original_quote": "a macro recall of 0.851",
+      "verified_statement": "CamemBERT-base | Headline + body — Macro R: 0.851.",
+      "row": 9,
+      "col": 5,
+      "raw_source": "0.851"
+    },
+    {
+      "claim_id": "c05",
+      "action": "preserve",
+      "original_quote": "an accuracy of 0.812",
+      "verified_statement": "CamemBERT-base | Headline only — Accuracy: 0.812.",
+      "row": 8,
+      "col": 2,
+      "raw_source": "0.812"
+    },
+    {
+      "claim_id": "c06",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.794",
+      "verified_statement": "CamemBERT-base | Headline only — Macro F1: 0.794.",
+      "row": 8,
+      "col": 3,
+      "raw_source": "0.794"
+    },
+    {
+      "claim_id": "c07",
+      "action": "preserve",
+      "original_quote": "0.856 accuracy",
+      "verified_statement": "CamemBERTav2-base | Headline + body (512 tok) — Accuracy: 0.856.",
+      "row": 6,
+      "col": 2,
+      "raw_source": "0.856"
+    },
+    {
+      "claim_id": "c08",
+      "action": "preserve",
+      "original_quote": "0.843 macro F1",
+      "verified_statement": "CamemBERTav2-base | Headline + body (512 tok) — Macro F1: 0.843.",
+      "row": 6,
+      "col": 3,
+      "raw_source": "0.843"
+    },
+    {
+      "claim_id": "c09",
+      "action": "preserve",
+      "original_quote": "0.861 accuracy",
+      "verified_statement": "CamemBERTav2-base | Headline + body | native 1,024-token context — Accuracy: 0.861.",
+      "row": 7,
+      "col": 2,
+      "raw_source": "0.861"
+    },
+    {
+      "claim_id": "c10",
+      "action": "preserve",
+      "original_quote": "0.847 macro F1",
+      "verified_statement": "CamemBERTav2-base | Headline + body | native 1,024-token context — Macro F1: 0.847.",
+      "row": 7,
+      "col": 3,
+      "raw_source": "0.847"
+    },
+    {
+      "claim_id": "c11",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.797",
+      "verified_statement": "CamemBERTav2-base | Headline only — Macro F1: 0.797.",
+      "row": 5,
+      "col": 3,
+      "raw_source": "0.797"
+    },
+    {
+      "claim_id": "c12",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.833",
+      "verified_statement": "mBERT | Headline + body — Macro F1: 0.833.",
+      "row": 4,
+      "col": 3,
+      "raw_source": "0.833"
+    },
+    {
+      "claim_id": "c13",
+      "action": "preserve",
+      "original_quote": "only 0.771",
+      "verified_statement": "mBERT | Headline only — Macro F1: 0.771.",
+      "row": 3,
+      "col": 3,
+      "raw_source": "0.771"
+    },
+    {
+      "claim_id": "c14",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.812",
+      "verified_statement": "TF-IDF + LogReg | Headline + body — Macro F1: 0.812.",
+      "row": 2,
+      "col": 3,
+      "raw_source": "0.812"
+    },
+    {
+      "claim_id": "c15",
+      "action": "preserve",
+      "original_quote": "yields 0.721",
+      "verified_statement": "TF-IDF + LogReg | Headline only — Macro F1: 0.721.",
+      "row": 1,
+      "col": 3,
+      "raw_source": "0.721"
+    },
+    {
+      "claim_id": "c16",
+      "action": "preserve",
+      "original_quote": "−0.091 for TF-IDF + LogReg",
+      "verified_statement": "TF-IDF + LogReg | Headline + body — ∆F1 (H-F): -0.091.",
+      "row": 2,
+      "col": 6,
+      "raw_source": "−0.091"
+    },
+    {
+      "claim_id": "c17",
+      "action": "preserve",
+      "original_quote": "−0.062 for mBERT",
+      "verified_statement": "mBERT | Headline + body — ∆F1 (H-F): -0.062.",
+      "row": 4,
+      "col": 6,
+      "raw_source": "−0.062"
+    },
+    {
+      "claim_id": "c18",
+      "action": "preserve",
+      "original_quote": "−0.050 for CamemBERTav2-base",
+      "verified_statement": "CamemBERTav2-base | Headline + body | native 1,024-token context — ∆F1 (H-F): -0.05.",
+      "row": 7,
+      "col": 6,
+      "raw_source": "−0.050"
+    },
+    {
+      "claim_id": "c19",
+      "action": "preserve",
+      "original_quote": "−0.053 for CamemBERT-base",
+      "verified_statement": "CamemBERT-base | Headline + body — ∆F1 (H-F): -0.053.",
+      "row": 9,
+      "col": 6,
+      "raw_source": "−0.053"
+    }
+  ],
+  "withheld": [
+    {
+      "claim_id": "c20",
+      "quote": "n = 13,146",
+      "reason": "unresolved target grounding"
+    },
+    {
+      "claim_id": "c21",
+      "quote": "macro F1 is 0.014 above",
+      "reason": "non-direct scope"
+    }
+  ],
+  "verified_summary": "CamemBERT-base | Headline + body — Accuracy: 0.86. CamemBERT-base | Headline + body — Macro F1: 0.847. CamemBERT-base | Headline + body — Macro P: 0.843. CamemBERT-base | Headline + body — Macro R: 0.851. CamemBERT-base | Headline only — Accuracy: 0.812. CamemBERT-base | Headline only — Macro F1: 0.794. CamemBERTav2-base | Headline + body (512 tok) — Accuracy: 0.856. CamemBERTav2-base | Headline + body (512 tok) — Macro F1: 0.843. CamemBERTav2-base | Headline + body | native 1,024-token context — Accuracy: 0.861. CamemBERTav2-base | Headline + body | native 1,024-token context — Macro F1: 0.847. CamemBERTav2-base | Headline only — Macro F1: 0.797. mBERT | Headline + body — Macro F1: 0.833. mBERT | Headline only — Macro F1: 0.771. TF-IDF + LogReg | Headline + body — Macro F1: 0.812. TF-IDF + LogReg | Headline only — Macro F1: 0.721. TF-IDF + LogReg | Headline + body — ∆F1 (H-F): -0.091. mBERT | Headline + body — ∆F1 (H-F): -0.062. CamemBERTav2-base | Headline + body | native 1,024-token context — ∆F1 (H-F): -0.05. CamemBERT-base | Headline + body — ∆F1 (H-F): -0.053.",
+  "rejected_proposals": [],
+  "note": "Deterministic source statements, not fluent full-summary rewriting; non-numerical claims not verified."
+}

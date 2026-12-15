@@ -1,4 +1,5 @@
-Local Python runner tests (not live Claude integration)
+Numeritas Skill 0.3.0-dev | three output modes | offline local validation
+Python 3.13.5
 test_ambiguity (test_engine.EngineTests.test_ambiguity) ... ok
 test_conditions_not_merged (test_engine.EngineTests.test_conditions_not_merged) ... ok
 test_conflicting_evidence (test_engine.EngineTests.test_conflicting_evidence) ... ok
@@ -17,6 +18,45 @@ test_preserve (test_engine.EngineTests.test_preserve) ... ok
 test_rejected_claim_recorded (test_engine.EngineTests.test_rejected_claim_recorded) ... ok
 test_thresholds (test_engine.EngineTests.test_thresholds) ... ok
 test_unit_recovery (test_engine.EngineTests.test_unit_recovery) ... ok
+test_alias_must_match_source (test_normalization.NormalizationTests.test_alias_must_match_source) ... ok
+test_aliases_multiple_conditions (test_normalization.NormalizationTests.test_aliases_multiple_conditions) ... ok
+test_all_original_claims_retained_and_unresolved_links_filtered (test_normalization.NormalizationTests.test_all_original_claims_retained_and_unresolved_links_filtered) ... ok
+test_condition_units_not_metric_units (test_normalization.NormalizationTests.test_condition_units_not_metric_units) ... ok
+test_corrupted_complex_table (test_normalization.NormalizationTests.test_corrupted_complex_table) ... ok
+test_cross_condition_repair_is_withheld (test_normalization.NormalizationTests.test_cross_condition_repair_is_withheld) ... ok
+test_duplicate_ids_rejected (test_normalization.NormalizationTests.test_duplicate_ids_rejected) ... ok
+test_exact_duplicate_rows_withheld (test_normalization.NormalizationTests.test_exact_duplicate_rows_withheld) ... ok
+test_existing_api_unchanged (test_normalization.NormalizationTests.test_existing_api_unchanged) ... ok
+test_immutable_original_and_coordinates (test_normalization.NormalizationTests.test_immutable_original_and_coordinates) ... ok
+test_invalid_layout_rejected (test_normalization.NormalizationTests.test_invalid_layout_rejected) ... ok
+test_metadata_is_not_numeric_candidate (test_normalization.NormalizationTests.test_metadata_is_not_numeric_candidate) ... ok
+test_missing_condition_not_guessed_from_number (test_normalization.NormalizationTests.test_missing_condition_not_guessed_from_number) ... ok
+test_non_direct_retained_unassessed (test_normalization.NormalizationTests.test_non_direct_retained_unassessed) ... ok
+test_preserve_with_marker_and_duplicate_entity (test_normalization.NormalizationTests.test_preserve_with_marker_and_duplicate_entity) ... ok
+test_rejected_extraction_retained (test_normalization.NormalizationTests.test_rejected_extraction_retained) ... ok
+test_repair_and_abstain_original_examples (test_normalization.NormalizationTests.test_repair_and_abstain_original_examples) ... ok
+test_signed_decimal_marker (test_normalization.NormalizationTests.test_signed_decimal_marker) ... ok
+test_undeclared_marker_not_removed (test_normalization.NormalizationTests.test_undeclared_marker_not_removed) ... ok
+test_unknown_marker_evidence_rejected (test_normalization.NormalizationTests.test_unknown_marker_evidence_rejected) ... ok
+test_unsupported_uncertainty_not_stripped (test_normalization.NormalizationTests.test_unsupported_uncertainty_not_stripped) ... ok
+test_value_blind_grounding (test_normalization.NormalizationTests.test_value_blind_grounding) ... ok
+test_wrong_condition_not_ignored (test_normalization.NormalizationTests.test_wrong_condition_not_ignored) ... ok
+test_corruption_and_missing_condition (test_normalized_skill.NormalizedSkillTests.test_corruption_and_missing_condition) ... ok
+test_existing_directory_not_overwritten (test_normalized_skill.NormalizedSkillTests.test_existing_directory_not_overwritten) ... ok
+test_full_report_parity_and_raw_provenance (test_normalized_skill.NormalizedSkillTests.test_full_report_parity_and_raw_provenance) ... ok
+test_invalid_config_no_output (test_normalized_skill.NormalizedSkillTests.test_invalid_config_no_output) ... ok
+test_missing_grounding_original_preserved (test_normalized_skill.NormalizedSkillTests.test_missing_grounding_original_preserved) ... ok
+test_version (test_normalized_skill.NormalizedSkillTests.test_version) ... ok
+test_alias_resolves_merged_condition (test_schema_normalization.SchemaTests.test_alias_resolves_merged_condition) ... ok
+test_empty_anchor_rejected (test_schema_normalization.SchemaTests.test_empty_anchor_rejected) ... ok
+test_invalid_entity_column (test_schema_normalization.SchemaTests.test_invalid_entity_column) ... ok
+test_invalid_spans (test_schema_normalization.SchemaTests.test_invalid_spans) ... ok
+test_merge_anchor_and_original_immutability (test_schema_normalization.SchemaTests.test_merge_anchor_and_original_immutability) ... ok
+test_no_implicit_fill (test_schema_normalization.SchemaTests.test_no_implicit_fill) ... ok
+test_physical_metric_first_both_profiles (test_schema_normalization.SchemaTests.test_physical_metric_first_both_profiles) ... ok
+test_repair_and_abstain_with_shifted_columns (test_schema_normalization.SchemaTests.test_repair_and_abstain_with_shifted_columns) ... ok
+test_value_blind_resolver_with_spans (test_schema_normalization.SchemaTests.test_value_blind_resolver_with_spans) ... ok
+test_wrong_condition_and_non_direct (test_schema_normalization.SchemaTests.test_wrong_condition_and_non_direct) ... ok
 test_all_examples_both_profiles_full_output_parity (test_skill.SkillTests.test_all_examples_both_profiles_full_output_parity) ... ok
 test_grounding_payload (test_skill.SkillTests.test_grounding_payload) ... ok
 test_integrity (test_skill.SkillTests.test_integrity) ... ok
@@ -25,8 +65,16 @@ test_no_live_flag (test_skill.SkillTests.test_no_live_flag) ... ok
 test_output_file (test_skill.SkillTests.test_output_file) ... ok
 test_prompt_contains_only_summary_input (test_skill.SkillTests.test_prompt_contains_only_summary_input) ... ok
 test_rejected_proposal_preserved (test_skill.SkillTests.test_rejected_proposal_preserved) ... ok
+test_changed_cell_or_relation_is_not_a_match (test_summary_check.SummaryCheckTests.test_changed_cell_or_relation_is_not_a_match) ... ok
+test_cli_status_and_input_immutability (test_summary_check.SummaryCheckTests.test_cli_status_and_input_immutability) ... ok
+test_empty_original_and_profile_mismatch (test_summary_check.SummaryCheckTests.test_empty_original_and_profile_mismatch) ... ok
+test_final_repair_abstain_unassessed_or_rejected_fails (test_summary_check.SummaryCheckTests.test_final_repair_abstain_unassessed_or_rejected_fails) ... ok
+test_new_duplicate_or_missing_facts (test_summary_check.SummaryCheckTests.test_new_duplicate_or_missing_facts) ... ok
+test_real_normalized_report (test_summary_check.SummaryCheckTests.test_real_normalized_report) ... ok
+test_real_repair_to_preserve_both_profiles (test_summary_check.SummaryCheckTests.test_real_repair_to_preserve_both_profiles) ... ok
+test_withheld_original_is_not_reintroduced (test_summary_check.SummaryCheckTests.test_withheld_original_is_not_reintroduced) ... ok
 
 ----------------------------------------------------------------------
-Ran 26 tests in 12.385s
+Ran 73 tests in 20.560s
 
 OK

@@ -1,6 +1,6 @@
 # Installation and testing
 
-This is a private integration draft for C2 Scientific Fidelity v0.1.0. The original engine source is bundled unchanged under `scripts/vendor/c2fidelity`; its SHA-256 manifest is checked before every command. Do not redistribute publicly until the research team approves licensing and authorship. No private benchmark, paper files, cache, or API credentials are bundled.
+This is a private integration draft for Numeritas Skill v0.3.0-dev (core engine v0.1.0). The original 11 core engine files and one experimental normalization adapter are bundled under `scripts/vendor/c2fidelity`; its SHA-256 manifest is checked before every command. Do not redistribute publicly until the research team approves licensing and authorship. No private benchmark, paper files, cache, or API credentials are bundled.
 
 ## Claude web / desktop
 
@@ -37,3 +37,23 @@ Then remove “We focus on Atlas.” and test the isolated sentence “Atlas ach
 ## Publication
 
 This skill is a portable integration layer, not a newly evaluated method. Use the existing project repository; copy the entire skill directory under `skills/` for distribution or `.claude/skills/` for local Claude Code. Preserve original package version and report the selected profile. Public release requires license, authorship, and supervisor approval. Claude web/Code execution has not been tested by the package builder; local runner tests do not prove live agent behavior.
+
+## Normalized workflow
+
+See [TABLE_NORMALIZATION.md](TABLE_NORMALIZATION.md). From the skill directory:
+
+```sh
+python scripts/c2_skill.py verify-normalized examples/normalization_demo.json --config examples/normalization_demo_config.json --out normalization_demo_run
+```
+
+Expected 1 preserve, raw source `0.82†`, cell (2,2). Do not reuse an existing output directory. Updated Skill hosted integration is not yet tested.
+
+## Normal use: three modes
+
+Enable the Skill and use a fresh Claude session. Upload the source paper and ask one of the following:
+
+- Summary: `Summarize this paper using Numeritas.`
+- Verification: `Verify the numerical claims in this summary using Numeritas.` (include the original summary and source paper.)
+- Audit: `Perform a numerical fidelity audit of Table 2 using Numeritas.`
+
+The Skill selects a route and mode internally. Summary and Verification reconstruct a narrative from authoritative emissions and recheck it using the actual engine and `check-summary`; if the final check fails, they return clearly labeled ledger statements instead. Audit returns the full evidence trail. See [OUTPUT_MODES.md](OUTPUT_MODES.md) for exact output contracts and limitations. No new engine or adapter behavior is introduced. Hosted acceptance of the three-mode workflow is pending.

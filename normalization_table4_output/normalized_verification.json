@@ -1,0 +1,691 @@
+{
+  "profile": "guarded-recovery",
+  "decisions": [
+    {
+      "claim_id": "c01",
+      "quote": "an accuracy of 0.860",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 9,
+        "col": 2,
+        "original": "0.860†",
+        "normalized": "0.860",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c02",
+      "quote": "a macro F1 of 0.847",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 9,
+        "col": 3,
+        "original": "0.847†",
+        "normalized": "0.847",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c03",
+      "quote": "a macro precision of 0.843",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 9,
+        "col": 4,
+        "original": "0.843†",
+        "normalized": "0.843",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c04",
+      "quote": "a macro recall of 0.851",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 9,
+        "col": 5,
+        "original": "0.851†",
+        "normalized": "0.851",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c05",
+      "quote": "an accuracy of 0.812",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 8,
+        "col": 2,
+        "original": "0.812",
+        "normalized": "0.812",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c06",
+      "quote": "a macro F1 of 0.794",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 8,
+        "col": 3,
+        "original": "0.794",
+        "normalized": "0.794",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c07",
+      "quote": "0.856 accuracy",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 6,
+        "col": 2,
+        "original": "0.856",
+        "normalized": "0.856",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c08",
+      "quote": "0.843 macro F1",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 6,
+        "col": 3,
+        "original": "0.843",
+        "normalized": "0.843",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c09",
+      "quote": "0.861 accuracy",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 7,
+        "col": 2,
+        "original": "0.861",
+        "normalized": "0.861",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c10",
+      "quote": "0.847 macro F1",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 7,
+        "col": 3,
+        "original": "0.847",
+        "normalized": "0.847",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c11",
+      "quote": "a macro F1 of 0.797",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 5,
+        "col": 3,
+        "original": "0.797",
+        "normalized": "0.797",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c12",
+      "quote": "a macro F1 of 0.833",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 4,
+        "col": 3,
+        "original": "0.833",
+        "normalized": "0.833",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c13",
+      "quote": "only 0.771",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 3,
+        "col": 3,
+        "original": "0.771",
+        "normalized": "0.771",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c14",
+      "quote": "a macro F1 of 0.812",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 2,
+        "col": 3,
+        "original": "0.812",
+        "normalized": "0.812",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c15",
+      "quote": "yields 0.721",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 1,
+        "col": 3,
+        "original": "0.721",
+        "normalized": "0.721",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c16",
+      "quote": "−0.091 for TF-IDF + LogReg",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c17",
+      "quote": "−0.062 for mBERT",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c18",
+      "quote": "−0.050 for CamemBERTav2-base",
+      "kind": "direct",
+      "action": "preserve",
+      "reason": "supported target; neighbors evaluated independently",
+      "source_provenance": {
+        "row": 7,
+        "col": 6,
+        "original": "−0.050",
+        "normalized": "−0.050",
+        "transformation": "unchanged",
+        "annotations": []
+      },
+      "engine_action": "preserve"
+    },
+    {
+      "claim_id": "c19",
+      "quote": "−0.053 for CamemBERT-base",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c20",
+      "quote": "n = 13,146",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No exact entity label in table",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c21",
+      "quote": "macro F1 is 0.014 above",
+      "kind": "other",
+      "action": "unassessed",
+      "reason": "Non-direct claim is outside table-cell scope",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    }
+  ],
+  "counts": {
+    "preserve": 16,
+    "repair": 0,
+    "abstain": 0,
+    "unassessed": 5
+  },
+  "verified_statements": [
+    {
+      "claim_id": "c01",
+      "action": "preserve",
+      "original_quote": "an accuracy of 0.860",
+      "verified_statement": "CamemBERT-base | [Input=Headline + body ⋆] — Accuracy: 0.86.",
+      "row": 9,
+      "col": 2,
+      "raw_source": "0.860†",
+      "normalized_source": "0.860",
+      "source_provenance": {
+        "row": 9,
+        "col": 2,
+        "original": "0.860†",
+        "normalized": "0.860",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "c02",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.847",
+      "verified_statement": "CamemBERT-base | [Input=Headline + body ⋆] — Macro F1: 0.847.",
+      "row": 9,
+      "col": 3,
+      "raw_source": "0.847†",
+      "normalized_source": "0.847",
+      "source_provenance": {
+        "row": 9,
+        "col": 3,
+        "original": "0.847†",
+        "normalized": "0.847",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "c03",
+      "action": "preserve",
+      "original_quote": "a macro precision of 0.843",
+      "verified_statement": "CamemBERT-base | [Input=Headline + body ⋆] — Macro P: 0.843.",
+      "row": 9,
+      "col": 4,
+      "raw_source": "0.843†",
+      "normalized_source": "0.843",
+      "source_provenance": {
+        "row": 9,
+        "col": 4,
+        "original": "0.843†",
+        "normalized": "0.843",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "c04",
+      "action": "preserve",
+      "original_quote": "a macro recall of 0.851",
+      "verified_statement": "CamemBERT-base | [Input=Headline + body ⋆] — Macro R: 0.851.",
+      "row": 9,
+      "col": 5,
+      "raw_source": "0.851†",
+      "normalized_source": "0.851",
+      "source_provenance": {
+        "row": 9,
+        "col": 5,
+        "original": "0.851†",
+        "normalized": "0.851",
+        "transformation": "documented numeric suffix separated",
+        "annotations": [
+          {
+            "marker": "†",
+            "caption_evidence": "† = best value per metric"
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "c05",
+      "action": "preserve",
+      "original_quote": "an accuracy of 0.812",
+      "verified_statement": "CamemBERT-base | [Input=Headline only] — Accuracy: 0.812.",
+      "row": 8,
+      "col": 2,
+      "raw_source": "0.812",
+      "normalized_source": "0.812",
+      "source_provenance": {
+        "row": 8,
+        "col": 2,
+        "original": "0.812",
+        "normalized": "0.812",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c06",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.794",
+      "verified_statement": "CamemBERT-base | [Input=Headline only] — Macro F1: 0.794.",
+      "row": 8,
+      "col": 3,
+      "raw_source": "0.794",
+      "normalized_source": "0.794",
+      "source_provenance": {
+        "row": 8,
+        "col": 3,
+        "original": "0.794",
+        "normalized": "0.794",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c07",
+      "action": "preserve",
+      "original_quote": "0.856 accuracy",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline + body (512 tok)] — Accuracy: 0.856.",
+      "row": 6,
+      "col": 2,
+      "raw_source": "0.856",
+      "normalized_source": "0.856",
+      "source_provenance": {
+        "row": 6,
+        "col": 2,
+        "original": "0.856",
+        "normalized": "0.856",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c08",
+      "action": "preserve",
+      "original_quote": "0.843 macro F1",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline + body (512 tok)] — Macro F1: 0.843.",
+      "row": 6,
+      "col": 3,
+      "raw_source": "0.843",
+      "normalized_source": "0.843",
+      "source_provenance": {
+        "row": 6,
+        "col": 3,
+        "original": "0.843",
+        "normalized": "0.843",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c09",
+      "action": "preserve",
+      "original_quote": "0.861 accuracy",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline + body‡] — Accuracy: 0.861.",
+      "row": 7,
+      "col": 2,
+      "raw_source": "0.861",
+      "normalized_source": "0.861",
+      "source_provenance": {
+        "row": 7,
+        "col": 2,
+        "original": "0.861",
+        "normalized": "0.861",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c10",
+      "action": "preserve",
+      "original_quote": "0.847 macro F1",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline + body‡] — Macro F1: 0.847.",
+      "row": 7,
+      "col": 3,
+      "raw_source": "0.847",
+      "normalized_source": "0.847",
+      "source_provenance": {
+        "row": 7,
+        "col": 3,
+        "original": "0.847",
+        "normalized": "0.847",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c11",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.797",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline only] — Macro F1: 0.797.",
+      "row": 5,
+      "col": 3,
+      "raw_source": "0.797",
+      "normalized_source": "0.797",
+      "source_provenance": {
+        "row": 5,
+        "col": 3,
+        "original": "0.797",
+        "normalized": "0.797",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c12",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.833",
+      "verified_statement": "mBERT | [Input=Headline + body] — Macro F1: 0.833.",
+      "row": 4,
+      "col": 3,
+      "raw_source": "0.833",
+      "normalized_source": "0.833",
+      "source_provenance": {
+        "row": 4,
+        "col": 3,
+        "original": "0.833",
+        "normalized": "0.833",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c13",
+      "action": "preserve",
+      "original_quote": "only 0.771",
+      "verified_statement": "mBERT | [Input=Headline only] — Macro F1: 0.771.",
+      "row": 3,
+      "col": 3,
+      "raw_source": "0.771",
+      "normalized_source": "0.771",
+      "source_provenance": {
+        "row": 3,
+        "col": 3,
+        "original": "0.771",
+        "normalized": "0.771",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c14",
+      "action": "preserve",
+      "original_quote": "a macro F1 of 0.812",
+      "verified_statement": "TF-IDF + LogReg | [Input=Headline + body] — Macro F1: 0.812.",
+      "row": 2,
+      "col": 3,
+      "raw_source": "0.812",
+      "normalized_source": "0.812",
+      "source_provenance": {
+        "row": 2,
+        "col": 3,
+        "original": "0.812",
+        "normalized": "0.812",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c15",
+      "action": "preserve",
+      "original_quote": "yields 0.721",
+      "verified_statement": "TF-IDF + LogReg | [Input=Headline only] — Macro F1: 0.721.",
+      "row": 1,
+      "col": 3,
+      "raw_source": "0.721",
+      "normalized_source": "0.721",
+      "source_provenance": {
+        "row": 1,
+        "col": 3,
+        "original": "0.721",
+        "normalized": "0.721",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    },
+    {
+      "claim_id": "c18",
+      "action": "preserve",
+      "original_quote": "−0.050 for CamemBERTav2-base",
+      "verified_statement": "CamemBERTav2-base | [Input=Headline + body‡] — ∆F1 (H-F): -0.05.",
+      "row": 7,
+      "col": 6,
+      "raw_source": "−0.050",
+      "normalized_source": "−0.050",
+      "source_provenance": {
+        "row": 7,
+        "col": 6,
+        "original": "−0.050",
+        "normalized": "−0.050",
+        "transformation": "unchanged",
+        "annotations": []
+      }
+    }
+  ],
+  "withheld": [
+    {
+      "claim_id": "c16",
+      "quote": "−0.091 for TF-IDF + LogReg",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c17",
+      "quote": "−0.062 for mBERT",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c19",
+      "quote": "−0.053 for CamemBERT-base",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No unique entity/condition row",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c20",
+      "quote": "n = 13,146",
+      "kind": "direct",
+      "action": "unassessed",
+      "reason": "No exact entity label in table",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    },
+    {
+      "claim_id": "c21",
+      "quote": "macro F1 is 0.014 above",
+      "kind": "other",
+      "action": "unassessed",
+      "reason": "Non-direct claim is outside table-cell scope",
+      "source_provenance": null,
+      "engine_action": "unassessed"
+    }
+  ],
+  "verified_summary": "CamemBERT-base | [Input=Headline + body ⋆] — Accuracy: 0.86. CamemBERT-base | [Input=Headline + body ⋆] — Macro F1: 0.847. CamemBERT-base | [Input=Headline + body ⋆] — Macro P: 0.843. CamemBERT-base | [Input=Headline + body ⋆] — Macro R: 0.851. CamemBERT-base | [Input=Headline only] — Accuracy: 0.812. CamemBERT-base | [Input=Headline only] — Macro F1: 0.794. CamemBERTav2-base | [Input=Headline + body (512 tok)] — Accuracy: 0.856. CamemBERTav2-base | [Input=Headline + body (512 tok)] — Macro F1: 0.843. CamemBERTav2-base | [Input=Headline + body‡] — Accuracy: 0.861. CamemBERTav2-base | [Input=Headline + body‡] — Macro F1: 0.847. CamemBERTav2-base | [Input=Headline only] — Macro F1: 0.797. mBERT | [Input=Headline + body] — Macro F1: 0.833. mBERT | [Input=Headline only] — Macro F1: 0.771. TF-IDF + LogReg | [Input=Headline + body] — Macro F1: 0.812. TF-IDF + LogReg | [Input=Headline only] — Macro F1: 0.721. CamemBERTav2-base | [Input=Headline + body‡] — ∆F1 (H-F): -0.05.",
+  "note": "Experimental adapter-filtered report; not independent evaluation. Raw engine output separate. Only direct table-cell claims assessed."
+}

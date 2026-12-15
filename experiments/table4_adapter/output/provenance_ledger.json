@@ -1,0 +1,1129 @@
+{
+  "label": "POST-HOC INPUT-NORMALIZATION PROVENANCE LEDGER (diagnostic; not independent evaluation)",
+  "source_table_file": "source_table.json (unchanged)",
+  "coordinate_convention": "zero-based physical (row, col); header row = 0",
+  "marker_legend": {
+    "⋆": {
+      "meaning": "recommended deployment model",
+      "source": "caption"
+    },
+    "†": {
+      "meaning": "best value per metric",
+      "source": "caption"
+    },
+    "‡": {
+      "meaning": "evaluated at native 1,024-token context",
+      "source": "caption"
+    }
+  },
+  "table_level_defaults": [
+    {
+      "statement": "all rows without ‡ use 512-token truncation",
+      "source": "caption",
+      "used_for_row_selection": false,
+      "reason": "explicit row-level evidence takes precedence; applying the default would make rows 5 and 6 indistinguishable"
+    }
+  ],
+  "row_identifiers": [
+    {
+      "row": 1,
+      "model": "TF-IDF + LogReg",
+      "input_clean": "Headline only",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "TF-IDF + LogReg | Headline only",
+      "original_model_cell": "TF-IDF + LogReg",
+      "original_input_cell": "Headline only"
+    },
+    {
+      "row": 2,
+      "model": "TF-IDF + LogReg",
+      "input_clean": "Headline + body",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "TF-IDF + LogReg | Headline + body",
+      "original_model_cell": "TF-IDF + LogReg",
+      "original_input_cell": "Headline + body"
+    },
+    {
+      "row": 3,
+      "model": "mBERT",
+      "input_clean": "Headline only",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "mBERT | Headline only",
+      "original_model_cell": "mBERT",
+      "original_input_cell": "Headline only"
+    },
+    {
+      "row": 4,
+      "model": "mBERT",
+      "input_clean": "Headline + body",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "mBERT | Headline + body",
+      "original_model_cell": "mBERT",
+      "original_input_cell": "Headline + body"
+    },
+    {
+      "row": 5,
+      "model": "CamemBERTav2-base",
+      "input_clean": "Headline only",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "CamemBERTav2-base | Headline only",
+      "original_model_cell": "CamemBERTav2-base",
+      "original_input_cell": "Headline only"
+    },
+    {
+      "row": 6,
+      "model": "CamemBERTav2-base",
+      "input_clean": "Headline + body (512 tok)",
+      "context": "512-token truncation",
+      "context_evidence": "explicit '(512 tok)' in the row's own Input cell",
+      "input_annotations": [],
+      "composite_id": "CamemBERTav2-base | Headline + body (512 tok)",
+      "original_model_cell": "CamemBERTav2-base",
+      "original_input_cell": "Headline + body (512 tok)"
+    },
+    {
+      "row": 7,
+      "model": "CamemBERTav2-base",
+      "input_clean": "Headline + body",
+      "context": "native 1,024-token context",
+      "context_evidence": "‡ legend in caption: 'evaluated at native 1,024-token context'",
+      "input_annotations": [
+        {
+          "marker": "‡",
+          "legend": "evaluated at native 1,024-token context"
+        }
+      ],
+      "composite_id": "CamemBERTav2-base | Headline + body | native 1,024-token context",
+      "original_model_cell": "CamemBERTav2-base",
+      "original_input_cell": "Headline + body‡"
+    },
+    {
+      "row": 8,
+      "model": "CamemBERT-base",
+      "input_clean": "Headline only",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [],
+      "composite_id": "CamemBERT-base | Headline only",
+      "original_model_cell": "CamemBERT-base",
+      "original_input_cell": "Headline only"
+    },
+    {
+      "row": 9,
+      "model": "CamemBERT-base",
+      "input_clean": "Headline + body",
+      "context": null,
+      "context_evidence": null,
+      "input_annotations": [
+        {
+          "marker": "⋆",
+          "legend": "recommended deployment model"
+        }
+      ],
+      "composite_id": "CamemBERT-base | Headline + body",
+      "original_model_cell": "CamemBERT-base",
+      "original_input_cell": "Headline + body ⋆"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "col": 1,
+      "original": "Input",
+      "adapted": "Input",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "original": "Accuracy",
+      "adapted": "Accuracy",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "original": "Macro F1",
+      "adapted": "Macro F1",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "original": "Macro P",
+      "adapted": "Macro P",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "original": "Macro R",
+      "adapted": "Macro R",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "original": "∆F1 (H−F)",
+      "adapted": "∆F1 (H−F)",
+      "annotations": [],
+      "transformation": "unchanged header cell",
+      "header": null,
+      "model": null
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "original": "Headline only",
+      "adapted": "Headline only",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "original": "0.738",
+      "adapted": "0.738",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "original": "0.721",
+      "adapted": "0.721",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "original": "0.714",
+      "adapted": "0.714",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "original": "0.731",
+      "adapted": "0.731",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "original": "N/A",
+      "adapted": "N/A",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "original": "TF-IDF + LogReg",
+      "adapted": "TF-IDF + LogReg | Headline only",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "original": "Headline + body",
+      "adapted": "Headline + body",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "original": "0.822",
+      "adapted": "0.822",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "original": "0.812",
+      "adapted": "0.812",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "original": "0.803",
+      "adapted": "0.803",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "original": "0.824",
+      "adapted": "0.824",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "original": "−0.091",
+      "adapted": "−0.091",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "original": "TF-IDF + LogReg",
+      "adapted": "TF-IDF + LogReg | Headline + body",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "TF-IDF + LogReg"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "original": "Headline only",
+      "adapted": "Headline only",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "original": "0.792",
+      "adapted": "0.792",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "original": "0.771",
+      "adapted": "0.771",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "original": "0.771",
+      "adapted": "0.771",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "original": "0.772",
+      "adapted": "0.772",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "original": "N/A",
+      "adapted": "N/A",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "mBERT"
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "original": "mBERT",
+      "adapted": "mBERT | Headline only",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "original": "Headline + body",
+      "adapted": "Headline + body",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "original": "0.845",
+      "adapted": "0.845",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "original": "0.833",
+      "adapted": "0.833",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "original": "0.835",
+      "adapted": "0.835",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "original": "0.831",
+      "adapted": "0.831",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "original": "−0.062",
+      "adapted": "−0.062",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "mBERT"
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "original": "mBERT",
+      "adapted": "mBERT | Headline + body",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "mBERT"
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "original": "Headline only",
+      "adapted": "Headline only",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "original": "0.813",
+      "adapted": "0.813",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "original": "0.797",
+      "adapted": "0.797",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "original": "0.796",
+      "adapted": "0.796",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "original": "0.797",
+      "adapted": "0.797",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "original": "N/A",
+      "adapted": "N/A",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "adapted": "CamemBERTav2-base | Headline only",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "original": "Headline + body (512 tok)",
+      "adapted": "Headline + body (512 tok)",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "original": "0.856",
+      "adapted": "0.856",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "original": "0.843",
+      "adapted": "0.843",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "original": "0.839",
+      "adapted": "0.839",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "original": "0.849",
+      "adapted": "0.849",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "original": "−0.046",
+      "adapted": "−0.046",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "adapted": "CamemBERTav2-base | Headline + body (512 tok)",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "original": "Headline + body‡",
+      "adapted": "Headline + body",
+      "annotations": [
+        {
+          "marker": "‡",
+          "legend": "evaluated at native 1,024-token context",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from Input label (marker is a table annotation)",
+      "header": "Input",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "original": "0.861",
+      "adapted": "0.861",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "original": "0.847",
+      "adapted": "0.847",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "original": "0.850",
+      "adapted": "0.850",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "original": "0.845",
+      "adapted": "0.845",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 6,
+      "original": "−0.050",
+      "adapted": "−0.050",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "adapted": "CamemBERTav2-base | Headline + body | native 1,024-token context",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "CamemBERTav2-base"
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "original": "Headline only",
+      "adapted": "Headline only",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "Input",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "original": "0.812",
+      "adapted": "0.812",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Accuracy",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "original": "0.794",
+      "adapted": "0.794",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro F1",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "original": "0.801",
+      "adapted": "0.801",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro P",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 5,
+      "original": "0.790",
+      "adapted": "0.790",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "Macro R",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "original": "N/A",
+      "adapted": "N/A",
+      "annotations": [],
+      "transformation": "unchanged non-numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "original": "CamemBERT-base",
+      "adapted": "CamemBERT-base | Headline only",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "original": "Headline + body ⋆",
+      "adapted": "Headline + body",
+      "annotations": [
+        {
+          "marker": "⋆",
+          "legend": "recommended deployment model",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from Input label (marker is a table annotation)",
+      "header": "Input",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "original": "0.860†",
+      "adapted": "0.860",
+      "annotations": [
+        {
+          "marker": "†",
+          "legend": "best value per metric",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from numeric value",
+      "header": "Accuracy",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "original": "0.847†",
+      "adapted": "0.847",
+      "annotations": [
+        {
+          "marker": "†",
+          "legend": "best value per metric",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from numeric value",
+      "header": "Macro F1",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 4,
+      "original": "0.843†",
+      "adapted": "0.843",
+      "annotations": [
+        {
+          "marker": "†",
+          "legend": "best value per metric",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from numeric value",
+      "header": "Macro P",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "original": "0.851†",
+      "adapted": "0.851",
+      "annotations": [
+        {
+          "marker": "†",
+          "legend": "best value per metric",
+          "legend_source": "caption"
+        }
+      ],
+      "transformation": "footnote marker separated from numeric value",
+      "header": "Macro R",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 6,
+      "original": "−0.053",
+      "adapted": "−0.053",
+      "annotations": [],
+      "transformation": "unchanged numeric cell",
+      "header": "∆F1 (H−F)",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "original": "CamemBERT-base",
+      "adapted": "CamemBERT-base | Headline + body",
+      "annotations": [],
+      "transformation": "composite row identifier (model | input [| caption/row-label-resolved context])",
+      "header": "Model",
+      "model": "CamemBERT-base"
+    },
+    {
+      "row": 0,
+      "col": 0,
+      "original": "Model",
+      "adapted": "Model | Input",
+      "annotations": [],
+      "transformation": "composite header for first column",
+      "header": null,
+      "model": null
+    }
+  ],
+  "claim_resolution": [
+    {
+      "id": "c01",
+      "status": "resolved",
+      "row": 9,
+      "col": 2,
+      "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]",
+      "evidence": [
+        "metric 'accuracy' -> col 2: header 'Accuracy'",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      ]
+    },
+    {
+      "id": "c02",
+      "status": "resolved",
+      "row": 9,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      ]
+    },
+    {
+      "id": "c03",
+      "status": "resolved",
+      "row": 9,
+      "col": 4,
+      "reason": "metric 'macro precision' -> col 4: header 'Macro P' (P = precision, abbreviation); entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]",
+      "evidence": [
+        "metric 'macro precision' -> col 4: header 'Macro P' (P = precision, abbreviation)",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      ]
+    },
+    {
+      "id": "c04",
+      "status": "resolved",
+      "row": 9,
+      "col": 5,
+      "reason": "metric 'macro recall' -> col 5: header 'Macro R' (R = recall, abbreviation); entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]",
+      "evidence": [
+        "metric 'macro recall' -> col 5: header 'Macro R' (R = recall, abbreviation)",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline + body input' (inp='Headline + body') -> candidate rows [9]"
+      ]
+    },
+    {
+      "id": "c05",
+      "status": "resolved",
+      "row": 8,
+      "col": 2,
+      "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline-only input' (inp='Headline only') -> candidate rows [8]",
+      "evidence": [
+        "metric 'accuracy' -> col 2: header 'Accuracy'",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline-only input' (inp='Headline only') -> candidate rows [8]"
+      ]
+    },
+    {
+      "id": "c06",
+      "status": "resolved",
+      "row": 8,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERT-base' -> candidate rows [8, 9]; condition 'headline-only input' (inp='Headline only') -> candidate rows [8]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "condition 'headline-only input' (inp='Headline only') -> candidate rows [8]"
+      ]
+    },
+    {
+      "id": "c07",
+      "status": "resolved",
+      "row": 6,
+      "col": 2,
+      "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]",
+      "evidence": [
+        "metric 'accuracy' -> col 2: header 'Accuracy'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]"
+      ]
+    },
+    {
+      "id": "c08",
+      "status": "resolved",
+      "row": 6,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition '512-token truncation' (ctx='512-token truncation') -> candidate rows [6]"
+      ]
+    },
+    {
+      "id": "c09",
+      "status": "resolved",
+      "row": 7,
+      "col": 2,
+      "reason": "metric 'accuracy' -> col 2: header 'Accuracy'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]",
+      "evidence": [
+        "metric 'accuracy' -> col 2: header 'Accuracy'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]"
+      ]
+    },
+    {
+      "id": "c10",
+      "status": "resolved",
+      "row": 7,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition 'native 1,024-token context' (ctx='native 1,024-token context') -> candidate rows [7]"
+      ]
+    },
+    {
+      "id": "c11",
+      "status": "resolved",
+      "row": 5,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'headline-only' (inp='Headline only') -> candidate rows [5]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition 'headline-only' (inp='Headline only') -> candidate rows [5]"
+      ]
+    },
+    {
+      "id": "c12",
+      "status": "resolved",
+      "row": 4,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'mBERT' -> candidate rows [3, 4]; condition 'full text (headline + body)' (inp='Headline + body') -> candidate rows [4]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'mBERT' -> candidate rows [3, 4]",
+        "condition 'full text (headline + body)' (inp='Headline + body') -> candidate rows [4]"
+      ]
+    },
+    {
+      "id": "c13",
+      "status": "resolved",
+      "row": 3,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'mBERT' -> candidate rows [3, 4]; condition 'the headline alone' (inp='Headline only') -> candidate rows [3]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'mBERT' -> candidate rows [3, 4]",
+        "condition 'the headline alone' (inp='Headline only') -> candidate rows [3]"
+      ]
+    },
+    {
+      "id": "c14",
+      "status": "resolved",
+      "row": 2,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; condition 'headline and body text' (inp='Headline + body') -> candidate rows [2]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'TF-IDF + LogReg' -> candidate rows [1, 2]",
+        "condition 'headline and body text' (inp='Headline + body') -> candidate rows [2]"
+      ]
+    },
+    {
+      "id": "c15",
+      "status": "resolved",
+      "row": 1,
+      "col": 3,
+      "reason": "metric 'macro F1' -> col 3: header 'Macro F1'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; condition 'headline text only' (inp='Headline only') -> candidate rows [1]",
+      "evidence": [
+        "metric 'macro F1' -> col 3: header 'Macro F1'",
+        "entity 'TF-IDF + LogReg' -> candidate rows [1, 2]",
+        "condition 'headline text only' (inp='Headline only') -> candidate rows [1]"
+      ]
+    },
+    {
+      "id": "c16",
+      "status": "resolved",
+      "row": 2,
+      "col": 6,
+      "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'TF-IDF + LogReg' -> candidate rows [1, 2]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [2] (value of the cell is NOT compared with the claim)",
+      "evidence": [
+        "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'",
+        "entity 'TF-IDF + LogReg' -> candidate rows [1, 2]",
+        "∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [2] (value of the cell is NOT compared with the claim)"
+      ]
+    },
+    {
+      "id": "c17",
+      "status": "resolved",
+      "row": 4,
+      "col": 6,
+      "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'mBERT' -> candidate rows [3, 4]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [4] (value of the cell is NOT compared with the claim)",
+      "evidence": [
+        "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'",
+        "entity 'mBERT' -> candidate rows [3, 4]",
+        "∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [4] (value of the cell is NOT compared with the claim)"
+      ]
+    },
+    {
+      "id": "c18",
+      "status": "resolved",
+      "row": 7,
+      "col": 6,
+      "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]; condition 'at 1,024 tokens' (ctx='native 1,024-token context') -> candidate rows [7]",
+      "evidence": [
+        "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'",
+        "entity 'CamemBERTav2-base' -> candidate rows [5, 6, 7]",
+        "condition 'at 1,024 tokens' (ctx='native 1,024-token context') -> candidate rows [7]"
+      ]
+    },
+    {
+      "id": "c19",
+      "status": "resolved",
+      "row": 9,
+      "col": 6,
+      "reason": "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'; entity 'CamemBERT-base' -> candidate rows [8, 9]; ∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [9] (value of the cell is NOT compared with the claim)",
+      "evidence": [
+        "metric 'headline-minus-full-text F1 difference' -> col 6: header '∆F1 (H−F)' + caption '∆F1 (Headline only − Full text)'",
+        "entity 'CamemBERT-base' -> candidate rows [8, 9]",
+        "∆F1 structural eligibility: rows whose ∆F1 cell is not the placeholder 'N/A' -> [9] (value of the cell is NOT compared with the claim)"
+      ]
+    },
+    {
+      "id": "c20",
+      "status": "out_of_scope",
+      "reason": "entity 'test set' is not a table row label; caption-only quantity",
+      "evidence": []
+    },
+    {
+      "id": "c21",
+      "status": "out_of_scope",
+      "reason": "non-direct (other) claim: derived/comparative; not a table-cell claim",
+      "evidence": []
+    }
+  ],
+  "guards": {
+    "resolver_inputs": [
+      "id",
+      "kind",
+      "entity",
+      "metric",
+      "condition"
+    ],
+    "value_blind": true,
+    "note": "quote and number_text are never passed to the resolver; the resolver reads only N/A-vs-numeric status of ∆F1 cells, never a numeric value"
+  }
+}

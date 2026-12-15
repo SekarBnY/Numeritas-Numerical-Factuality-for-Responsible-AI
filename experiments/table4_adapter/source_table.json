@@ -1,0 +1,124 @@
+{
+  "paper": {
+    "title": "FrenchNews-7: Benchmarking Cross-Publisher French News Editorial Desk Classification",
+    "venue": "IJCNLP-AACL 2026, pages 1982–1997 (file 2026_aacl-long_91.pdf)"
+  },
+  "table_id": "Table 4",
+  "printed_page": 1988,
+  "pdf_page": 7,
+  "section": "§5.1 Main Results (held-out test split, n = 13,146; in-distribution)",
+  "caption": "Table 4: Test set results (n = 13,146) across all models and input conditions. ⋆ = recommended deployment model; † = best value per metric (95% bootstrap CIs for ⋆: Accuracy [0.854, 0.866], Macro F1 [0.841, 0.854]); ‡ evaluated at native 1,024-token context (all other rows use 512-token truncation). ∆F1 (Headline only − Full text): negative values indicate full text outperforms headline-only.",
+  "experimental_conditions": {
+    "evaluation_set": "in-distribution test split, n = 13,146",
+    "input_conditions": [
+      "Headline only",
+      "Headline + body"
+    ],
+    "token_limit": "512-token truncation for all rows except the ‡ row (native 1,024-token context)",
+    "metrics": "Accuracy; Macro F1; Macro P; Macro R; ∆F1 (H−F) = Headline-only F1 minus full-text F1",
+    "uncertainty": "95% bootstrap CIs given only for the ⋆ row: Accuracy [0.854, 0.866], Macro F1 [0.841, 0.854]"
+  },
+  "table_notes": {
+    "⋆": "recommended deployment model (marker is in the Input cell)",
+    "†": "best value per metric (marker is attached to the value in 4 cells of the ⋆ row)",
+    "‡": "evaluated at native 1,024-token context (marker is in the Input cell)",
+    "N/A": "∆F1 not defined for headline-only rows"
+  },
+  "transcription_notes": [
+    "Cells are literal strings; † ⋆ ‡ markers and the Unicode minus (−) are preserved.",
+    "Model names repeat across rows; the Input column distinguishes rows.",
+    "Marker placement checked against the rendered page image of PDF p.7."
+  ],
+  "table": [
+    [
+      "Model",
+      "Input",
+      "Accuracy",
+      "Macro F1",
+      "Macro P",
+      "Macro R",
+      "∆F1 (H−F)"
+    ],
+    [
+      "TF-IDF + LogReg",
+      "Headline only",
+      "0.738",
+      "0.721",
+      "0.714",
+      "0.731",
+      "N/A"
+    ],
+    [
+      "TF-IDF + LogReg",
+      "Headline + body",
+      "0.822",
+      "0.812",
+      "0.803",
+      "0.824",
+      "−0.091"
+    ],
+    [
+      "mBERT",
+      "Headline only",
+      "0.792",
+      "0.771",
+      "0.771",
+      "0.772",
+      "N/A"
+    ],
+    [
+      "mBERT",
+      "Headline + body",
+      "0.845",
+      "0.833",
+      "0.835",
+      "0.831",
+      "−0.062"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline only",
+      "0.813",
+      "0.797",
+      "0.796",
+      "0.797",
+      "N/A"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline + body (512 tok)",
+      "0.856",
+      "0.843",
+      "0.839",
+      "0.849",
+      "−0.046"
+    ],
+    [
+      "CamemBERTav2-base",
+      "Headline + body‡",
+      "0.861",
+      "0.847",
+      "0.850",
+      "0.845",
+      "−0.050"
+    ],
+    [
+      "CamemBERT-base",
+      "Headline only",
+      "0.812",
+      "0.794",
+      "0.801",
+      "0.790",
+      "N/A"
+    ],
+    [
+      "CamemBERT-base",
+      "Headline + body ⋆",
+      "0.860†",
+      "0.847†",
+      "0.843†",
+      "0.851†",
+      "−0.053"
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "profile": "guarded-recovery",
+  "decisions": [
+    {
+      "claim_id": "a",
+      "quote": "Orion in test reports 0.82 Accuracy",
+      "kind": "direct",
+      "aligned_tuple": [
+        2,
+        2,
+        "0.82",
+        ""
+      ],
+      "grounding": {
+        "id": "a",
+        "row": 2,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "Unique entity, condition and metric labels (configured aliases if applicable)"
+      },
+      "alignment_status": "aligned",
+      "action": "preserve",
+      "cell": [
+        2,
+        2,
+        "0.82",
+        ""
+      ],
+      "detected_error": false,
+      "reason": "supported target; neighbors evaluated independently",
+      "treatment": "agreement"
+    }
+  ],
+  "trace": [],
+  "verified_statements": [
+    {
+      "claim_id": "a",
+      "action": "preserve",
+      "original_quote": "Orion in test reports 0.82 Accuracy",
+      "verified_statement": "Orion | [Split=test] — Accuracy: 0.82.",
+      "row": 2,
+      "col": 2,
+      "raw_source": "0.82"
+    }
+  ],
+  "withheld": [],
+  "verified_summary": "Orion | [Split=test] — Accuracy: 0.82.",
+  "rejected_proposals": [],
+  "note": "Deterministic source statements, not fluent full-summary rewriting; non-numerical claims not verified."
+}

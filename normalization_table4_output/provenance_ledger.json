@@ -1,0 +1,888 @@
+{
+  "coordinates": "zero-based, unchanged from source; header row 0",
+  "config": {
+    "condition_columns": [
+      "Input"
+    ],
+    "metric_columns": [
+      "Accuracy",
+      "Macro F1",
+      "Macro P",
+      "Macro R",
+      "∆F1 (H−F)"
+    ],
+    "metric_aliases": {
+      "macro precision": "Macro P",
+      "macro recall": "Macro R",
+      "headline-minus-full-text F1 difference": "∆F1 (H−F)"
+    },
+    "condition_aliases": {
+      "headline + body input": {
+        "Input": "Headline + body ⋆"
+      },
+      "headline-only input": {
+        "Input": "Headline only"
+      },
+      "512-token truncation": {
+        "Input": "Headline + body (512 tok)"
+      },
+      "native 1,024-token context": {
+        "Input": "Headline + body‡"
+      },
+      "headline-only": {
+        "Input": "Headline only"
+      },
+      "full text (headline + body)": {
+        "Input": "Headline + body"
+      },
+      "the headline alone": {
+        "Input": "Headline only"
+      },
+      "headline and body text": {
+        "Input": "Headline + body"
+      },
+      "headline text only": {
+        "Input": "Headline only"
+      },
+      "at 1,024 tokens": {
+        "Input": "Headline + body‡"
+      }
+    },
+    "numeric_markers": {
+      "†": "† = best value per metric"
+    }
+  },
+  "rows": [
+    {
+      "row": 1,
+      "entity": "TF-IDF + LogReg",
+      "conditions": {
+        "Input": "Headline only"
+      },
+      "label": "TF-IDF + LogReg | [Input=Headline only]",
+      "ambiguous": false
+    },
+    {
+      "row": 2,
+      "entity": "TF-IDF + LogReg",
+      "conditions": {
+        "Input": "Headline + body"
+      },
+      "label": "TF-IDF + LogReg | [Input=Headline + body]",
+      "ambiguous": false
+    },
+    {
+      "row": 3,
+      "entity": "mBERT",
+      "conditions": {
+        "Input": "Headline only"
+      },
+      "label": "mBERT | [Input=Headline only]",
+      "ambiguous": false
+    },
+    {
+      "row": 4,
+      "entity": "mBERT",
+      "conditions": {
+        "Input": "Headline + body"
+      },
+      "label": "mBERT | [Input=Headline + body]",
+      "ambiguous": false
+    },
+    {
+      "row": 5,
+      "entity": "CamemBERTav2-base",
+      "conditions": {
+        "Input": "Headline only"
+      },
+      "label": "CamemBERTav2-base | [Input=Headline only]",
+      "ambiguous": false
+    },
+    {
+      "row": 6,
+      "entity": "CamemBERTav2-base",
+      "conditions": {
+        "Input": "Headline + body (512 tok)"
+      },
+      "label": "CamemBERTav2-base | [Input=Headline + body (512 tok)]",
+      "ambiguous": false
+    },
+    {
+      "row": 7,
+      "entity": "CamemBERTav2-base",
+      "conditions": {
+        "Input": "Headline + body‡"
+      },
+      "label": "CamemBERTav2-base | [Input=Headline + body‡]",
+      "ambiguous": false
+    },
+    {
+      "row": 8,
+      "entity": "CamemBERT-base",
+      "conditions": {
+        "Input": "Headline only"
+      },
+      "label": "CamemBERT-base | [Input=Headline only]",
+      "ambiguous": false
+    },
+    {
+      "row": 9,
+      "entity": "CamemBERT-base",
+      "conditions": {
+        "Input": "Headline + body ⋆"
+      },
+      "label": "CamemBERT-base | [Input=Headline + body ⋆]",
+      "ambiguous": false
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "original": "Model",
+      "normalized": "Model",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "original": "Input",
+      "normalized": "Metadata: Input",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "original": "Accuracy",
+      "normalized": "Accuracy",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "original": "Macro F1",
+      "normalized": "Macro F1",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "original": "Macro P",
+      "normalized": "Macro P",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "original": "Macro R",
+      "normalized": "Macro R",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "original": "∆F1 (H−F)",
+      "normalized": "∆F1 (H−F)",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "original": "TF-IDF + LogReg",
+      "normalized": "TF-IDF + LogReg | [Input=Headline only]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "original": "Headline only",
+      "normalized": "Metadata: Headline only",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "original": "0.738",
+      "normalized": "0.738",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "original": "0.721",
+      "normalized": "0.721",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "original": "0.714",
+      "normalized": "0.714",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "original": "0.731",
+      "normalized": "0.731",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "original": "N/A",
+      "normalized": "N/A",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "original": "TF-IDF + LogReg",
+      "normalized": "TF-IDF + LogReg | [Input=Headline + body]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "original": "Headline + body",
+      "normalized": "Metadata: Headline + body",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "original": "0.822",
+      "normalized": "0.822",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "original": "0.812",
+      "normalized": "0.812",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "original": "0.803",
+      "normalized": "0.803",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "original": "0.824",
+      "normalized": "0.824",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "original": "−0.091",
+      "normalized": "−0.091",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "original": "mBERT",
+      "normalized": "mBERT | [Input=Headline only]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "original": "Headline only",
+      "normalized": "Metadata: Headline only",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "original": "0.792",
+      "normalized": "0.792",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "original": "0.771",
+      "normalized": "0.771",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "original": "0.771",
+      "normalized": "0.771",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "original": "0.772",
+      "normalized": "0.772",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "original": "N/A",
+      "normalized": "N/A",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "original": "mBERT",
+      "normalized": "mBERT | [Input=Headline + body]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "original": "Headline + body",
+      "normalized": "Metadata: Headline + body",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "original": "0.845",
+      "normalized": "0.845",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "original": "0.833",
+      "normalized": "0.833",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "original": "0.835",
+      "normalized": "0.835",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "original": "0.831",
+      "normalized": "0.831",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "original": "−0.062",
+      "normalized": "−0.062",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "normalized": "CamemBERTav2-base | [Input=Headline only]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "original": "Headline only",
+      "normalized": "Metadata: Headline only",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "original": "0.813",
+      "normalized": "0.813",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "original": "0.797",
+      "normalized": "0.797",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "original": "0.796",
+      "normalized": "0.796",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "original": "0.797",
+      "normalized": "0.797",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "original": "N/A",
+      "normalized": "N/A",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "normalized": "CamemBERTav2-base | [Input=Headline + body (512 tok)]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "original": "Headline + body (512 tok)",
+      "normalized": "Metadata: Headline + body (512 tok)",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "original": "0.856",
+      "normalized": "0.856",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "original": "0.843",
+      "normalized": "0.843",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "original": "0.839",
+      "normalized": "0.839",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "original": "0.849",
+      "normalized": "0.849",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "original": "−0.046",
+      "normalized": "−0.046",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "original": "CamemBERTav2-base",
+      "normalized": "CamemBERTav2-base | [Input=Headline + body‡]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "original": "Headline + body‡",
+      "normalized": "Metadata: Headline + body‡",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "original": "0.861",
+      "normalized": "0.861",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "original": "0.847",
+      "normalized": "0.847",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "original": "0.850",
+      "normalized": "0.850",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "original": "0.845",
+      "normalized": "0.845",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 7,
+      "col": 6,
+      "original": "−0.050",
+      "normalized": "−0.050",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "original": "CamemBERT-base",
+      "normalized": "CamemBERT-base | [Input=Headline only]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "original": "Headline only",
+      "normalized": "Metadata: Headline only",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "original": "0.812",
+      "normalized": "0.812",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "original": "0.794",
+      "normalized": "0.794",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "original": "0.801",
+      "normalized": "0.801",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 5,
+      "original": "0.790",
+      "normalized": "0.790",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "original": "N/A",
+      "normalized": "N/A",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "original": "CamemBERT-base",
+      "normalized": "CamemBERT-base | [Input=Headline + body ⋆]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "original": "Headline + body ⋆",
+      "normalized": "Metadata: Headline + body ⋆",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "original": "0.860†",
+      "normalized": "0.860",
+      "transformation": "documented numeric suffix separated",
+      "annotations": [
+        {
+          "marker": "†",
+          "caption_evidence": "† = best value per metric"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "original": "0.847†",
+      "normalized": "0.847",
+      "transformation": "documented numeric suffix separated",
+      "annotations": [
+        {
+          "marker": "†",
+          "caption_evidence": "† = best value per metric"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "col": 4,
+      "original": "0.843†",
+      "normalized": "0.843",
+      "transformation": "documented numeric suffix separated",
+      "annotations": [
+        {
+          "marker": "†",
+          "caption_evidence": "† = best value per metric"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "original": "0.851†",
+      "normalized": "0.851",
+      "transformation": "documented numeric suffix separated",
+      "annotations": [
+        {
+          "marker": "†",
+          "caption_evidence": "† = best value per metric"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "col": 6,
+      "original": "−0.053",
+      "normalized": "−0.053",
+      "transformation": "unchanged",
+      "annotations": []
+    }
+  ],
+  "claim_resolution": [
+    {
+      "id": "c01",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 9,
+      "col": 2,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c02",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 9,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c03",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 9,
+      "col": 4,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c04",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 9,
+      "col": 5,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c05",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 8,
+      "col": 2,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c06",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 8,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c07",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 6,
+      "col": 2,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c08",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 6,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c09",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 7,
+      "col": 2,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c10",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 7,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c11",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 5,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c12",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 4,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c13",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 3,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c14",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 2,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c15",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 1,
+      "col": 3,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c16",
+      "status": "unresolved",
+      "reason": "No unique entity/condition row",
+      "candidate_rows": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "c17",
+      "status": "unresolved",
+      "reason": "No unique entity/condition row",
+      "candidate_rows": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "c18",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 7,
+      "col": 6,
+      "entity_axis": "row"
+    },
+    {
+      "id": "c19",
+      "status": "unresolved",
+      "reason": "No unique entity/condition row",
+      "candidate_rows": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "c20",
+      "status": "unresolved",
+      "reason": "No exact entity label in table"
+    },
+    {
+      "id": "c21",
+      "status": "unresolved",
+      "reason": "Non-direct claim is outside table-cell scope"
+    }
+  ],
+  "note": "Explicit schema and aliases require source review. Unresolved claims restricted to non-direct in engine copy; original request unchanged. No claim numbers in resolver."
+}

@@ -1,0 +1,58 @@
+{
+  "table": [
+    [
+      "System",
+      "Metadata: Split",
+      "Accuracy",
+      "F1"
+    ],
+    [
+      "Orion | [Split=train]",
+      "Metadata: train",
+      "0.95",
+      "0.94"
+    ],
+    [
+      "Orion | [Split=test]",
+      "Metadata: test",
+      "0.82",
+      "0.81"
+    ],
+    [
+      "Lyra | [Split=test]",
+      "Metadata: test",
+      "0.90",
+      "0.89"
+    ]
+  ],
+  "caption": "† = statistically significant",
+  "summary": "Orion in test reports 0.82 Accuracy.",
+  "extraction": {
+    "claims": [
+      {
+        "id": "a",
+        "kind": "direct",
+        "entity": "Orion",
+        "metric": "Accuracy",
+        "condition": "test",
+        "condition_quote": "test",
+        "quote": "Orion in test reports 0.82 Accuracy",
+        "number_text": "0.82"
+      }
+    ],
+    "links": [],
+    "focus": []
+  },
+  "grounding": {
+    "mappings": [
+      {
+        "id": "a",
+        "row": 2,
+        "col": 2,
+        "entity_axis": "row",
+        "reason": "Unique entity, condition and metric labels (configured aliases if applicable)"
+      }
+    ],
+    "focus_mappings": []
+  }
+}

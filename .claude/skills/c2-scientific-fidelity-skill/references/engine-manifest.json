@@ -12,6 +12,8 @@
     "c2fidelity/pipeline.py": "45803e00b66ff277b8f2d7f36526dff5f7a0a6fd9802e8d650e30e92a3c1cab4",
     "c2fidelity/prompts.py": "7404ef332110d54ae098c27f2b90df4a727faafa89e8c30dde0f3baba03acdfd",
     "c2fidelity/providers.py": "41066d3d53c2ed79c769b27d72293d90a0db684c08833202db2fdff3f71d98b1",
-    "c2fidelity/recovery.py": "edf1d02ef96a270e7fd252a52b6775e790309cd372f511b58654c4b1a20d80eb"
-  }
+    "c2fidelity/recovery.py": "edf1d02ef96a270e7fd252a52b6775e790309cd372f511b58654c4b1a20d80eb",
+    "c2fidelity/normalization.py": "48f84499fca5bf3b7e9704accc886d30b4d4358c9d9272eee7c1ba435a060252"
+  },
+  "skill_version": "0.3.0-dev"
 }

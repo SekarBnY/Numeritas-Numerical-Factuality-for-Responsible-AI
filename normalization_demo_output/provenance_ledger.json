@@ -1,0 +1,190 @@
+{
+  "coordinates": "zero-based, unchanged from source; header row 0",
+  "config": {
+    "condition_columns": [
+      "Split"
+    ],
+    "metric_columns": [
+      "Accuracy",
+      "F1"
+    ],
+    "numeric_markers": {
+      "†": "† = statistically significant"
+    }
+  },
+  "rows": [
+    {
+      "row": 1,
+      "entity": "Orion",
+      "conditions": {
+        "Split": "train"
+      },
+      "label": "Orion | [Split=train]",
+      "ambiguous": false
+    },
+    {
+      "row": 2,
+      "entity": "Orion",
+      "conditions": {
+        "Split": "test"
+      },
+      "label": "Orion | [Split=test]",
+      "ambiguous": false
+    },
+    {
+      "row": 3,
+      "entity": "Lyra",
+      "conditions": {
+        "Split": "test"
+      },
+      "label": "Lyra | [Split=test]",
+      "ambiguous": false
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "original": "System",
+      "normalized": "System",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "original": "Split",
+      "normalized": "Metadata: Split",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "original": "Accuracy",
+      "normalized": "Accuracy",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "original": "F1",
+      "normalized": "F1",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "original": "Orion",
+      "normalized": "Orion | [Split=train]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "original": "train",
+      "normalized": "Metadata: train",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "original": "0.95",
+      "normalized": "0.95",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "original": "0.94",
+      "normalized": "0.94",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "original": "Orion",
+      "normalized": "Orion | [Split=test]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "original": "test",
+      "normalized": "Metadata: test",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "original": "0.82†",
+      "normalized": "0.82",
+      "transformation": "documented numeric suffix separated",
+      "annotations": [
+        {
+          "marker": "†",
+          "caption_evidence": "† = statistically significant"
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "original": "0.81",
+      "normalized": "0.81",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "original": "Lyra",
+      "normalized": "Lyra | [Split=test]",
+      "transformation": "composite row label",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "original": "test",
+      "normalized": "Metadata: test",
+      "transformation": "metadata excluded from numerical candidates",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "original": "0.90",
+      "normalized": "0.90",
+      "transformation": "unchanged",
+      "annotations": []
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "original": "0.89",
+      "normalized": "0.89",
+      "transformation": "unchanged",
+      "annotations": []
+    }
+  ],
+  "claim_resolution": [
+    {
+      "id": "a",
+      "status": "resolved",
+      "reason": "Unique entity, condition and metric labels (configured aliases if applicable)",
+      "row": 2,
+      "col": 2,
+      "entity_axis": "row"
+    }
+  ],
+  "note": "Explicit schema and aliases require source review. Unresolved claims restricted to non-direct in engine copy; original request unchanged. No claim numbers in resolver."
+}
