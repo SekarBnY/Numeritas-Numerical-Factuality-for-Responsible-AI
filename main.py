@@ -3,7 +3,7 @@ import json
 from c2fidelity import Verifier
 
 # Load input data
-with open("my_test.json", encoding="utf-8") as file:
+with open("examples/context_resolved.json", encoding="utf-8") as file:
     request = json.load(file)
 
 # Initialize C2
