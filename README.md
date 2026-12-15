@@ -98,6 +98,26 @@ offline robustness improvements reproduced in Google Colab.
 Post-hoc results should not be interpreted as independent
 generalization performance.
 
+
+### Performance Visualization
+
+![Numeritas Research Performance](docs/assets/research_results.svg)
+
+The Guarded Recovery profile demonstrates substantial
+post-hoc improvements in natural claim coverage and
+corruption restoration without modifying the frozen
+decision thresholds.
+
+### Independent Baseline Comparison
+
+![Numeritas Baseline Comparison](docs/assets/baseline_comparison.svg)
+
+The independent controlled evaluation demonstrates
+the effectiveness of evidence-constrained numerical
+correction compared with direct LLM correction and
+verification-only baselines.
+
+
 ### Software Validation
 
 - 18 core engine unit tests.
