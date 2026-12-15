@@ -1,8 +1,29 @@
-# C2 Scientific Fidelity
 
-Research software for ambiguity-aware, evidence-constrained numerical repair of LLM-generated scientific summaries. **Research preview 0.1.0**, not a general-purpose fact checker.
+# Numeritas: Numerical Factuality for Responsible AI
 
-Two profiles: `v3` (independent evaluation implementation) and `guarded-recovery` (post-hoc robustness treatment, reproduced in Colab). Both share the frozen decision engine. The latter is not independently validated on unseen papers.
+**Verify. Repair. Abstain.**
+
+Numeritas is a research-oriented Python framework and Agent Skill
+for ambiguity-aware, evidence-constrained numerical verification
+and selective correction in LLM-generated scientific summaries.
+
+Rather than forcing corrections, Numeritas evaluates competing
+source-supported repair candidates through contextual and
+cross-claim evidence, abstaining when insufficient evidence
+prevents a justified decision.
+
+Originally developed as the C2 research framework for
+RAI Forum 2027.
+
+## Research Status
+
+Version: 0.1.0 — Research Preview
+
+Numeritas supports two implementation profiles:
+
+- `v3`: Independently evaluated research implementation.
+- `guarded-recovery`: Post-hoc robustness-enhanced implementation.
+
 
 ## Install and try (no API keys)
 
